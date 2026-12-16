@@ -8,72 +8,74 @@ import Lenis from "lenis";
 import { gsap } from "gsap";
 import { createPortal } from "react-dom";
 
+const modelImage = (fileName: string) => `/yash-raj-model-portfolio/images/model/${fileName}`;
+
 const photographs = [
   {
-    src: "/images/model/IMG_8613.PNG",
+    src: modelImage("IMG_8613.PNG"),
     alt: "Yash Raj seated in a softly lit portrait",
     name: "Soft light",
     number: "01",
     className: "portfolio-image--one",
   },
   {
-    src: "/images/model/IMG_8629.JPG.jpeg",
+    src: modelImage("IMG_8629.JPG.jpeg"),
     alt: "Yash Raj seated facing the camera against a terracotta studio backdrop",
     name: "Still, in colour",
     number: "02",
     className: "portfolio-image--two",
   },
   {
-    src: "/images/model/IMG_8630.JPG.jpeg",
+    src: modelImage("IMG_8630.JPG.jpeg"),
     alt: "Yash Raj seated and looking to one side against a terracotta backdrop",
     name: "A passing glance",
     number: "03",
     className: "portfolio-image--three",
   },
   {
-    src: "/images/model/IMG_8633.JPG.jpeg",
+    src: modelImage("IMG_8633.JPG.jpeg"),
     alt: "Yash Raj seated with one hand near his face",
     name: "A quiet study",
     number: "04",
     className: "portfolio-image--four",
   },
   {
-    src: "/images/model/IMG_8634.JPG.jpeg",
+    src: modelImage("IMG_8634.JPG.jpeg"),
     alt: "Yash Raj seated in a relaxed studio portrait",
     name: "In repose",
     number: "05",
     className: "portfolio-image--five",
   },
   {
-    src: "/images/model/IMG_8635.JPG.jpeg",
+    src: modelImage("IMG_8635.JPG.jpeg"),
     alt: "Yash Raj seated against a warm red studio backdrop",
     name: "Held in colour",
     number: "06",
     className: "portfolio-image--six",
   },
   {
-    src: "/images/model/IMG_8636.JPG.jpeg",
+    src: modelImage("IMG_8636.JPG.jpeg"),
     alt: "Yash Raj looking down in a close studio portrait",
     name: "A pause",
     number: "07",
     className: "portfolio-image--seven",
   },
   {
-    src: "/images/model/IMG_8637.JPG.jpeg",
+    src: modelImage("IMG_8637.JPG.jpeg"),
     alt: "Yash Raj standing beside a chair in a full-length studio portrait",
     name: "Form & space",
     number: "08",
     className: "portfolio-image--eight",
   },
   {
-    src: "/images/model/IMG_8638.JPG.jpeg",
+    src: modelImage("IMG_8638.JPG.jpeg"),
     alt: "Yash Raj standing in front of a circular terracotta backdrop",
     name: "A study in scale",
     number: "09",
     className: "portfolio-image--nine",
   },
   {
-    src: "/images/model/IMG_8641.JPG.jpeg",
+    src: modelImage("IMG_8641.JPG.jpeg"),
     alt: "Yash Raj seated cross-legged in a studio portrait",
     name: "The in-between",
     number: "10",
@@ -118,11 +120,11 @@ const measurements = [
 ] as const;
 
 const digitals = [
-  { label: "Front headshot", src: "/images/model/IMG_8629.JPG.jpeg", alt: "Yash Raj in a front-facing studio portrait", imageClass: "digital-headshot" },
+  { label: "Front headshot", src: modelImage("IMG_8629.JPG.jpeg"), alt: "Yash Raj in a front-facing studio portrait", imageClass: "digital-headshot" },
   { label: "Side profile", src: null, alt: "Side profile photograph to be updated", imageClass: "" },
-  { label: "Full-length front", src: "/images/model/IMG_8637.JPG.jpeg", alt: "Yash Raj in a full-length studio portrait", imageClass: "digital-full" },
+  { label: "Full-length front", src: modelImage("IMG_8637.JPG.jpeg"), alt: "Yash Raj in a full-length studio portrait", imageClass: "digital-full" },
   { label: "Full-length side", src: null, alt: "Full-length side photograph to be updated", imageClass: "" },
-  { label: "Natural expression", src: "/images/model/IMG_8613.PNG", alt: "Yash Raj in a natural portrait", imageClass: "digital-natural" },
+  { label: "Natural expression", src: modelImage("IMG_8613.PNG"), alt: "Yash Raj in a natural portrait", imageClass: "digital-natural" },
 ] as const;
 
 const equipment = [
@@ -251,7 +253,7 @@ function Hero() {
   return (
     <section className="hero" id="home" aria-labelledby="hero-title">
       <div className="hero-image-wrap">
-        <Image src="/images/model/IMG_8629.JPG.jpeg" alt="Yash Raj in a considered studio portrait" fill preload sizes="(max-width: 700px) 100vw, 68vw" className="hero-image" />
+        <Image src={modelImage("IMG_8629.JPG.jpeg")} alt="Yash Raj in a considered studio portrait" fill preload sizes="(max-width: 700px) 100vw, 68vw" className="hero-image" />
       </div>
       <div className="hero-shade" />
       <div className="hero-meta"><span>MODEL <i>/</i> INDIA</span><span>YASH RAJ — THE MODEL</span></div>
@@ -432,10 +434,10 @@ function Contact() {
       <div className="section-kicker" data-reveal><span>07 / CONTACT</span><span>BOOKING & CASTING</span></div>
       <div className="contact-main" data-reveal>
         <span className="eyebrow">FOR BOOKINGS & CASTINGS</span>
-        <a className="contact-title" href="mailto:yraj47630@gmail.com?subject=Enquiry%20for%20Yash%20Raj">Let&apos;s<br /><em>begin.</em><ArrowDownRight className="contact-arrow" strokeWidth={1} /></a>
+        <a className="contact-title" href="mailto:yraj47630@gmail.com?bcc=nandni141144149%40gmail.com&subject=Enquiry%20for%20Yash%20Raj">Let&apos;s<br /><em>begin.</em><ArrowDownRight className="contact-arrow" strokeWidth={1} /></a>
         <p>For work, collaborations and enquiries.</p>
         <div className="contact-details" aria-label="Booking contact details">
-          <a className="contact-detail" href="mailto:yraj47630@gmail.com?subject=Enquiry%20for%20Yash%20Raj"><span>BOOKING EMAIL</span><span>yraj47630@gmail.com</span></a>
+          <a className="contact-detail" href="mailto:yraj47630@gmail.com?bcc=nandni141144149%40gmail.com&subject=Enquiry%20for%20Yash%20Raj"><span>BOOKING EMAIL</span><span>yraj47630@gmail.com</span></a>
           <a className="contact-detail" href="tel:+919068833741"><span>PHONE</span><span>+91 90688 33741</span></a>
           <a className="contact-detail contact-whatsapp" href="https://wa.me/919068833741" target="_blank" rel="noreferrer"><span>WHATSAPP</span><span>START A CONVERSATION <ArrowRight size={14} aria-hidden="true" /></span></a>
         </div>
