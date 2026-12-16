@@ -1,39 +1,90 @@
 "use client";
 
 import Image from "next/image";
-import { ArrowDown, ArrowDownRight, ArrowRight, Menu, X } from "lucide-react";
+import { ArrowDown, ArrowDownRight, ArrowRight, ChevronLeft, ChevronRight, Menu, X } from "lucide-react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import Lenis from "lenis";
 import { gsap } from "gsap";
+import { createPortal } from "react-dom";
 
 const photographs = [
   {
-    src: "/images/model/IMG_8629.JPG.jpeg",
-    alt: "Yash Raj seated against a terracotta studio backdrop",
-    name: "Still, in colour",
+    src: "/images/model/IMG_8613.PNG",
+    alt: "Yash Raj seated in a softly lit portrait",
+    name: "Soft light",
     number: "01",
     className: "portfolio-image--one",
   },
   {
-    src: "/images/model/IMG_8633.JPG.jpeg",
-    alt: "Yash Raj in a thoughtful portrait",
-    name: "A quiet study",
+    src: "/images/model/IMG_8629.JPG.jpeg",
+    alt: "Yash Raj seated facing the camera against a terracotta studio backdrop",
+    name: "Still, in colour",
     number: "02",
     className: "portfolio-image--two",
   },
   {
-    src: "/images/model/IMG_8637.JPG.jpeg",
-    alt: "Yash Raj in a full length studio portrait",
-    name: "Form & space",
+    src: "/images/model/IMG_8630.JPG.jpeg",
+    alt: "Yash Raj seated and looking to one side against a terracotta backdrop",
+    name: "A passing glance",
     number: "03",
     className: "portfolio-image--three",
+  },
+  {
+    src: "/images/model/IMG_8633.JPG.jpeg",
+    alt: "Yash Raj seated with one hand near his face",
+    name: "A quiet study",
+    number: "04",
+    className: "portfolio-image--four",
+  },
+  {
+    src: "/images/model/IMG_8634.JPG.jpeg",
+    alt: "Yash Raj seated in a relaxed studio portrait",
+    name: "In repose",
+    number: "05",
+    className: "portfolio-image--five",
+  },
+  {
+    src: "/images/model/IMG_8635.JPG.jpeg",
+    alt: "Yash Raj seated against a warm red studio backdrop",
+    name: "Held in colour",
+    number: "06",
+    className: "portfolio-image--six",
+  },
+  {
+    src: "/images/model/IMG_8636.JPG.jpeg",
+    alt: "Yash Raj looking down in a close studio portrait",
+    name: "A pause",
+    number: "07",
+    className: "portfolio-image--seven",
+  },
+  {
+    src: "/images/model/IMG_8637.JPG.jpeg",
+    alt: "Yash Raj standing beside a chair in a full-length studio portrait",
+    name: "Form & space",
+    number: "08",
+    className: "portfolio-image--eight",
+  },
+  {
+    src: "/images/model/IMG_8638.JPG.jpeg",
+    alt: "Yash Raj standing in front of a circular terracotta backdrop",
+    name: "A study in scale",
+    number: "09",
+    className: "portfolio-image--nine",
+  },
+  {
+    src: "/images/model/IMG_8641.JPG.jpeg",
+    alt: "Yash Raj seated cross-legged in a studio portrait",
+    name: "The in-between",
+    number: "10",
+    className: "portfolio-image--ten",
   },
 ];
 
 const navigation = [
   ["HOME", "#home"],
   ["PORTFOLIO", "#portfolio"],
+  ["FILMS", "#fashion-films"],
   ["ABOUT", "#about"],
   ["DIGITALS", "#digitals"],
   ["CONTACT", "#contact"],
@@ -168,6 +219,12 @@ function Experience() {
       return;
     }
     const lenis = new Lenis({ duration: 1.05, smoothWheel: true, anchors: true });
+    const handleLightbox = (event: Event) => {
+      const { open } = (event as CustomEvent<{ open: boolean }>).detail;
+      if (open) lenis.stop();
+      else lenis.start();
+    };
+    window.addEventListener("portfolio:lightbox", handleLightbox);
     let frame = 0;
     const raf = (time: number) => { lenis.raf(time); frame = requestAnimationFrame(raf); };
     frame = requestAnimationFrame(raf);
@@ -184,7 +241,7 @@ function Experience() {
       }
     }), { threshold: 0.15 });
     reveal.forEach((element) => observer.observe(element));
-    return () => { cancelAnimationFrame(frame); lenis.destroy(); observer.disconnect(); animations.forEach((animation) => animation.kill()); };
+    return () => { cancelAnimationFrame(frame); window.removeEventListener("portfolio:lightbox", handleLightbox); lenis.destroy(); observer.disconnect(); animations.forEach((animation) => animation.kill()); };
   }, [reduceMotion]);
   return null;
 }
@@ -194,7 +251,7 @@ function Hero() {
   return (
     <section className="hero" id="home" aria-labelledby="hero-title">
       <div className="hero-image-wrap">
-        <Image src="/images/model/IMG_8629.JPG.jpeg" alt="Yash Raj in a considered studio portrait" fill priority sizes="(max-width: 700px) 100vw, 68vw" className="hero-image" />
+        <Image src="/images/model/IMG_8629.JPG.jpeg" alt="Yash Raj in a considered studio portrait" fill preload sizes="(max-width: 700px) 100vw, 68vw" className="hero-image" />
       </div>
       <div className="hero-shade" />
       <div className="hero-meta"><span>MODEL <i>/</i> INDIA</span><span>YASH RAJ — THE MODEL</span></div>
@@ -233,20 +290,114 @@ function CreativeExperience() {
   );
 }
 
-function Portfolio() {
+function Portfolio({ onLightboxOpenChange }: { onLightboxOpenChange: (open: boolean) => void }) {
+  const [activeIndex, setActiveIndex] = useState<number | null>(null);
+  const closeButton = useRef<HTMLButtonElement | null>(null);
+  const dialog = useRef<HTMLDivElement | null>(null);
+  const touchStart = useRef<number | null>(null);
+  const lastTrigger = useRef<HTMLButtonElement | null>(null);
+  const reduceMotion = useReducedMotion();
+  const isLightboxOpen = activeIndex !== null;
+  const openAt = (index: number, trigger: HTMLButtonElement) => {
+    lastTrigger.current = trigger;
+    setActiveIndex(index);
+    onLightboxOpenChange(true);
+  };
+  const close = useCallback(() => {
+    setActiveIndex(null);
+    onLightboxOpenChange(false);
+  }, [onLightboxOpenChange]);
+  useEffect(() => {
+    if (!isLightboxOpen) return;
+    const bodyOverflow = document.body.style.overflow;
+    const bodyPadding = document.body.style.paddingRight;
+    const rootOverflow = document.documentElement.style.overflow;
+    const scrollbarWidth = window.innerWidth - document.documentElement.clientWidth;
+    document.body.style.overflow = "hidden";
+    document.documentElement.style.overflow = "hidden";
+    if (scrollbarWidth > 0) document.body.style.paddingRight = `${scrollbarWidth}px`;
+    closeButton.current?.focus();
+
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        event.preventDefault();
+        close();
+      } else if (event.key === "ArrowRight") {
+        event.preventDefault();
+        setActiveIndex((current) => current === null ? null : (current + 1) % photographs.length);
+      } else if (event.key === "ArrowLeft") {
+        event.preventDefault();
+        setActiveIndex((current) => current === null ? null : (current - 1 + photographs.length) % photographs.length);
+      } else if (event.key === "Tab") {
+        const buttons = dialog.current?.querySelectorAll<HTMLButtonElement>("button:not(:disabled)");
+        if (!buttons?.length) return;
+        const first = buttons[0];
+        const last = buttons[buttons.length - 1];
+        if (event.shiftKey && document.activeElement === first) {
+          event.preventDefault();
+          last.focus();
+        } else if (!event.shiftKey && document.activeElement === last) {
+          event.preventDefault();
+          first.focus();
+        }
+      }
+    };
+    window.addEventListener("keydown", handleKeyDown);
+    return () => {
+      window.removeEventListener("keydown", handleKeyDown);
+      document.body.style.overflow = bodyOverflow;
+      document.body.style.paddingRight = bodyPadding;
+      document.documentElement.style.overflow = rootOverflow;
+      lastTrigger.current?.focus();
+    };
+  }, [close, isLightboxOpen]);
+
   return (
     <section className="portfolio section-pad" id="portfolio">
-      <div className="section-kicker" data-reveal><span>02 / SELECTED IMAGES</span><span>STUDIO PORTRAITS</span></div>
-      <div className="portfolio-heading" data-reveal><h2>In the<br /><em>frame.</em></h2><p>A first look at the portfolio.<br />More to come.</p></div>
+      <div className="section-kicker" data-reveal><span>03 / PORTFOLIO</span><span>STUDIO PORTRAITS</span></div>
+      <div className="portfolio-heading" data-reveal><h2>In the<br /><em>frame.</em></h2><p>A collection of portraits<br />and considered gestures.</p></div>
       <div className="portfolio-grid">
-        {photographs.map((photo) => (
+        {photographs.map((photo, index) => (
           <figure className={`portfolio-card ${photo.className}`} key={photo.number} data-reveal>
-            <div className="portfolio-image-wrap"><Image src={photo.src} alt={photo.alt} fill sizes="(max-width: 700px) 88vw, (max-width: 1000px) 43vw, 32vw" className="portfolio-image" /></div>
+            <button className="portfolio-image-button" type="button" aria-label={`Open photograph ${photo.number}: ${photo.alt}`} onClick={(event) => openAt(index, event.currentTarget)}>
+              <span className="portfolio-image-wrap"><Image src={photo.src} alt="" fill sizes="(max-width: 700px) 88vw, (max-width: 1000px) 43vw, 32vw" className="portfolio-image" /></span>
+            </button>
             <figcaption><span>{photo.number} / {photo.name}</span><span>Y.R</span></figcaption>
           </figure>
         ))}
       </div>
-      <p className="digital-note" data-reveal><span>03 / DIGITALS</span><span>Portraits shown in their original studio setting.</span></p>
+      <p className="digital-note" data-reveal><span>AN EVOLVING PORTFOLIO</span><span>Select an image to view the full frame.</span></p>
+      {activeIndex !== null && typeof document !== "undefined" && createPortal(
+        <motion.div className="lightbox-backdrop" role="presentation" onMouseDown={(event) => { if (event.target === event.currentTarget) close(); }} initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: reduceMotion ? 0 : 0.22 }}>
+          <div className="lightbox-dialog" ref={dialog} role="dialog" aria-modal="true" aria-label="Portfolio image viewer">
+            <div className="lightbox-header"><span>YASH RAJ <i>/</i> PORTFOLIO</span><span>{photographs[activeIndex].number} <i>/</i> {String(photographs.length).padStart(2, "0")}</span><button className="lightbox-close" type="button" aria-label="Close image viewer" ref={closeButton} onClick={close}><X size={23} strokeWidth={1.25} /></button></div>
+            <button className="lightbox-nav lightbox-prev" type="button" aria-label="Previous photograph" onClick={() => setActiveIndex((activeIndex - 1 + photographs.length) % photographs.length)}><ChevronLeft size={26} strokeWidth={1.2} /></button>
+            <AnimatePresence mode="wait" initial={false}>
+              <motion.figure className="lightbox-figure" key={photographs[activeIndex].src} initial={reduceMotion ? false : { opacity: 0, scale: 0.99 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0 }} transition={{ duration: reduceMotion ? 0 : 0.2 }} onTouchStart={(event) => { touchStart.current = event.changedTouches[0]?.clientX ?? null; }} onTouchEnd={(event) => {
+                if (touchStart.current === null) return;
+                const distance = event.changedTouches[0]?.clientX - touchStart.current;
+                if (Math.abs(distance) > 45) setActiveIndex((activeIndex + (distance < 0 ? 1 : -1) + photographs.length) % photographs.length);
+                touchStart.current = null;
+              }}>
+                <div className="lightbox-image-wrap"><Image src={photographs[activeIndex].src} alt={photographs[activeIndex].alt} fill sizes="100vw" quality={85} loading="eager" fetchPriority="high" /></div>
+                <figcaption><span>{photographs[activeIndex].name}</span><span>{photographs[activeIndex].number} / {String(photographs.length).padStart(2, "0")}</span></figcaption>
+              </motion.figure>
+            </AnimatePresence>
+            <button className="lightbox-nav lightbox-next" type="button" aria-label="Next photograph" onClick={() => setActiveIndex((activeIndex + 1) % photographs.length)}><ChevronRight size={26} strokeWidth={1.2} /></button>
+            <p className="lightbox-swipe-hint">SWIPE TO EXPLORE</p>
+          </div>
+        </motion.div>,
+        document.body,
+      )}
+    </section>
+  );
+}
+
+function FashionFilms() {
+  return (
+    <section className="fashion-films section-pad" id="fashion-films">
+      <div className="section-kicker" data-reveal><span>04 / MOVING IMAGE</span><span>FASHION FILMS</span></div>
+      <div className="films-layout" data-reveal><div><span className="eyebrow">A PLACE FOR MOTION</span><h2>Stories in<br /><em>motion.</em></h2></div><div className="film-placeholder"><span className="film-mark" aria-hidden="true">YR</span><span>FASHION FILMS</span><p>Films will appear here when available.</p><span className="film-index">— / —</span></div></div>
     </section>
   );
 }
@@ -254,7 +405,7 @@ function Portfolio() {
 function ModelDigitals() {
   return (
     <section className="digitals-section section-pad" id="digitals">
-      <div className="section-kicker" data-reveal><span>03 / MODEL DIGITALS</span><span>FOR CASTING & AGENCIES</span></div>
+      <div className="section-kicker" data-reveal><span>05 / MODEL DIGITALS</span><span>FOR CASTING & AGENCIES</span></div>
       <div className="digitals-heading" data-reveal><div><span className="eyebrow">YASH RAJ / INDIA</span><h2>In natural<br /><em>light.</em></h2></div><p>Simple, unretouched views for casting reference. Additional digitals and measurements will be added as they become available.</p></div>
       <div className="digitals-grid">
         {digitals.map((item, index) => <figure className={`digital-card digital-card--${index + 1}`} key={item.label} data-reveal><div className={`digital-photo ${item.src ? "" : "digital-photo--pending"}`}>
@@ -269,7 +420,7 @@ function ModelDigitals() {
 function CreativeProduction() {
   return (
     <section className="production section-pad" aria-labelledby="production-title">
-      <div className="section-kicker" data-reveal><span>04 / BEHIND THE FRAME</span><span>CREATIVE PRODUCTION</span></div>
+      <div className="section-kicker" data-reveal><span>06 / BEHIND THE FRAME</span><span>CREATIVE PRODUCTION</span></div>
       <div className="production-layout" data-reveal><div><span className="eyebrow">A SECONDARY PRACTICE</span><h2 id="production-title">Tools for<br /><em>the story.</em></h2></div><div className="equipment-list">{equipment.map(([label, value]) => <div className="equipment-row" key={label}><span>{label}</span><p>{value}</p></div>)}</div></div>
     </section>
   );
@@ -278,8 +429,17 @@ function CreativeProduction() {
 function Contact() {
   return (
     <section className="contact section-pad" id="contact">
-      <div className="section-kicker" data-reveal><span>05 / CONTACT</span><span>BOOKING & CASTING</span></div>
-      <div className="contact-main" data-reveal><span className="eyebrow">FOR BOOKINGS & CASTINGS</span><a className="contact-title" href="mailto:?subject=Enquiry%20for%20Yash%20Raj">Let&apos;s<br /><em>begin.</em><ArrowDownRight className="contact-arrow" strokeWidth={1} /></a><p>For work, collaborations and enquiries.</p></div>
+      <div className="section-kicker" data-reveal><span>07 / CONTACT</span><span>BOOKING & CASTING</span></div>
+      <div className="contact-main" data-reveal>
+        <span className="eyebrow">FOR BOOKINGS & CASTINGS</span>
+        <a className="contact-title" href="mailto:yraj47630@gmail.com?subject=Enquiry%20for%20Yash%20Raj">Let&apos;s<br /><em>begin.</em><ArrowDownRight className="contact-arrow" strokeWidth={1} /></a>
+        <p>For work, collaborations and enquiries.</p>
+        <div className="contact-details" aria-label="Booking contact details">
+          <a className="contact-detail" href="mailto:yraj47630@gmail.com?subject=Enquiry%20for%20Yash%20Raj"><span>BOOKING EMAIL</span><span>yraj47630@gmail.com</span></a>
+          <a className="contact-detail" href="tel:+919068833741"><span>PHONE</span><span>+91 90688 33741</span></a>
+          <a className="contact-detail contact-whatsapp" href="https://wa.me/919068833741" target="_blank" rel="noreferrer"><span>WHATSAPP</span><span>START A CONVERSATION <ArrowRight size={14} aria-hidden="true" /></span></a>
+        </div>
+      </div>
       <footer className="footer"><a className="wordmark" href="#home">YASH RAJ<span>®</span></a><span>THE MODEL · INDIA</span><a href="#home" className="back-top">BACK TO TOP ↑</a><span>© 2026</span></footer>
     </section>
   );
@@ -287,15 +447,21 @@ function Contact() {
 
 export default function Home() {
   const reduceMotion = useReducedMotion();
+  const [lightboxOpen, setLightboxOpen] = useState(false);
+  const handleLightboxOpenChange = useCallback((open: boolean) => {
+    setLightboxOpen(open);
+    window.dispatchEvent(new CustomEvent("portfolio:lightbox", { detail: { open } }));
+  }, []);
   return (
-    <main>
+    <main inert={lightboxOpen}>
       <Preloader />
       <Experience />
       <Navigation />
       <Hero />
       <About />
       <CreativeExperience />
-      <Portfolio />
+      <Portfolio onLightboxOpenChange={handleLightboxOpenChange} />
+      <FashionFilms />
       <ModelDigitals />
       <CreativeProduction />
       <Contact />
