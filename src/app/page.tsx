@@ -382,7 +382,7 @@ function SelectedWorks() {
 
 function FeaturedFilms() {
   const films = [
-    { slug: "sawal", title: "SAWAL", src: image("sawal-poster.webp"), alt: "SAWAL music-film poster featuring Yash Raj" },
+    { slug: "sawal", title: "SAWAAL", src: image("sawal-poster.webp"), alt: "SAWAAL music-film poster featuring Yash Raj" },
     { slug: "nazdikiyan", title: "NAZDIKIYAN", src: image("nazdikiyan-poster.webp"), alt: "NAZDIKIYAN music-film poster featuring Yash Raj" },
   ];
   return (
@@ -496,8 +496,18 @@ function BehindFrame() {
           <a className="text-link" href={workHref("behind-the-frame")}>EXPLORE PROJECT NOTES <ArrowRight size={15} /></a>
         </div>
         <div className="behind-project-links" aria-label="Projects with behind-the-scenes footage">
-          <a href={workHref("sawal")}><span>01 / SAWAL</span><span>VIEW FILM &amp; BTS <ArrowRight size={15} /></span></a>
-          <a href={workHref("nazdikiyan")}><span>02 / NAZDIKIYAN</span><span>VIEW FILM &amp; BTS <ArrowRight size={15} /></span></a>
+          <a className="behind-project-card" href={workHref("sawal")}>
+            <span className="behind-project-image">
+              <Image src={image("bts-session-poster.webp")} alt="Behind-the-scenes session still from the SAWAAL shoot" fill sizes="(max-width: 760px) 92vw, 42vw" />
+            </span>
+            <span className="behind-project-meta"><span>01 / SAWAAL</span><span>VIEW FILM &amp; BTS <ArrowRight size={15} /></span></span>
+          </a>
+          <a className="behind-project-card" href={workHref("nazdikiyan")}>
+            <span className="behind-project-image">
+              <Image src={image("nazdikiyan-poster.webp")} alt="NAZDIKIYAN music-film poster featuring Yash Raj" fill sizes="(max-width: 760px) 92vw, 42vw" />
+            </span>
+            <span className="behind-project-meta"><span>02 / NAZDIKIYAN</span><span>VIEW FILM &amp; BTS <ArrowRight size={15} /></span></span>
+          </a>
         </div>
       </div>
       <div className="archive-links" data-reveal aria-label="More creative work">
@@ -539,6 +549,7 @@ function About() {
         </div>
         <div className="about-side">
           <span className="silver-rule" />
+          <p>Height 5&apos;8&quot; · Based in Bareilly, India · Available for modelling, shoots and collaborations.</p>
           <p>His work spans creative storytelling, cinematic video production, shoot coordination, editing supervision, content publishing and brand communication.</p>
           <p>He enjoys developing engaging short-form content, exploring social media trends and creating visual stories that connect with audiences. His approach combines creativity, consistency and attention to detail.</p>
           <a href="#contact" className="text-link">GET IN TOUCH <ArrowRight size={16} /></a>
@@ -607,6 +618,10 @@ function Contact() {
           <a className="contact-detail contact-whatsapp" href="https://wa.me/919068833741" target="_blank" rel="noreferrer">
             <span>WHATSAPP</span>
             <span>START A CONVERSATION <ArrowRight size={14} /></span>
+          </a>
+          <a className="contact-detail" href="https://www.instagram.com/yashraj_3009" target="_blank" rel="noreferrer">
+            <span>INSTAGRAM</span>
+            <span>@yashraj_3009 <ArrowRight size={14} /></span>
           </a>
         </div>
       </div>
