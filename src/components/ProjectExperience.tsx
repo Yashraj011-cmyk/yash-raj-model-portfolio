@@ -417,7 +417,7 @@ export default function ProjectExperience({ project }: { project: PortfolioProje
             </div>
             <div className="bts-project-grid">
               {[
-                ["sawal", "SAWAL", "/assets/images/sawal-poster.webp"],
+                ["sawal", "SAWAAL", "/assets/images/sawal-poster.webp"],
                 ["nazdikiyan", "NAZDIKIYAN", "/assets/images/nazdikiyan-poster.webp"],
               ].map(([slug, title, src]) => (
                 <a className="bts-project-link" href={`${basePath}/work/${slug}/`} key={slug}>
