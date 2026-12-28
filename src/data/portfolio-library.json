@@ -1,0 +1,2244 @@
+{
+  "projects": [
+    {
+      "slug": "sawal",
+      "title": "SAWAL",
+      "category": "MUSIC FILM",
+      "description": "A selected music-film story and related short-form material from the archive.",
+      "images": [
+        {
+          "src": "/assets/images/sawal-poster.webp",
+          "source": "01-Music-Videos/Music-Video-01/MusicPoster/The wait is over see you tomorrow at 11 am only on THE MUSIC JUNCTION link in bio ... #Swal #vi.webp",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "sawal"
+          ],
+          "width": 1400,
+          "height": 1475
+        },
+        {
+          "src": "/assets/library/images/photo-25.webp",
+          "source": "06-Photography/Editorial/My song ( sawal ) ÃƒÂ¢Ã‹Å“Ã‚ÂÃƒÂ¯Ã‚Â¸Ã‚Â#new #newsong #viral #explorepage #explore #bareilly (1).jpg",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "sawal"
+          ],
+          "width": 1170,
+          "height": 1463
+        },
+        {
+          "src": "/assets/library/images/photo-26.webp",
+          "source": "06-Photography/Editorial/My song ( sawal ) ÃƒÂ¢Ã‹Å“Ã‚ÂÃƒÂ¯Ã‚Â¸Ã‚Â#new #newsong #viral #explorepage #explore #bareilly.jpg",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "sawal"
+          ],
+          "width": 1170,
+          "height": 1463
+        },
+        {
+          "src": "/assets/library/images/photo-38.webp",
+          "source": "06-Photography/Full-Body/My song ( sawal ) ÃƒÂ¢Ã‹Å“Ã‚ÂÃƒÂ¯Ã‚Â¸Ã‚Â#new #newsong #viral #explorepage #explore #bareilly (2).jpg",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "sawal"
+          ],
+          "width": 1170,
+          "height": 1463
+        }
+      ],
+      "videos": [
+        {
+          "src": "/assets/library/video/video-01.mp4",
+          "poster": "/assets/library/posters/video-01.webp",
+          "source": "01-Music-Videos/Music-Video-01/song-shorts/#sawal #themusicjunction #viralvideo #firstsong #saidmusicpresent.mp4",
+          "title": "Selected film / 01",
+          "categories": [
+            "sawal"
+          ],
+          "duration": 18.5,
+          "width": 720,
+          "height": 1280,
+          "aspectRatio": 0.5625
+        },
+        {
+          "src": "/assets/library/video/video-02.mp4",
+          "poster": "/assets/library/posters/video-02.webp",
+          "source": "01-Music-Videos/Music-Video-01/song-shorts/And now-ItÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢s me. My self. My time. My era. And my infinite aura ÃƒÂ°Ã…Â¸Ã¢â‚¬ËœÃ¢â‚¬ËœÃƒÂ¢Ã…â€œÃ‚Â¨(Day 1 shoot) #viral #trending.mp4",
+          "title": "Selected film / 02",
+          "categories": [
+            "sawal"
+          ],
+          "duration": 24,
+          "width": 720,
+          "height": 1280,
+          "aspectRatio": 0.5625
+        },
+        {
+          "src": "/assets/library/video/video-03.mp4",
+          "poster": "/assets/library/posters/video-03.webp",
+          "source": "01-Music-Videos/Music-Video-01/song-shorts/Full video on YouTube link in bio ÃƒÂ°Ã…Â¸Ã¢â‚¬ÂÃ¢â‚¬â€ÃƒÂ¢Ã¢â€žÂ¢Ã‚Â¥ÃƒÂ¯Ã‚Â¸Ã‚Â(Ankho m tere sabl h unka bnunga jawa m mana ki tu thi jaan (1).mp4",
+          "title": "Selected film / 03",
+          "categories": [
+            "sawal"
+          ],
+          "duration": 54.43,
+          "width": 720,
+          "height": 1280,
+          "aspectRatio": 0.5625
+        },
+        {
+          "src": "/assets/library/video/video-04.mp4",
+          "poster": "/assets/library/posters/video-04.webp",
+          "source": "01-Music-Videos/Music-Video-01/song-shorts/My first song ÃƒÂ°Ã…Â¸Ã¢â€žÂ¢Ã¢â‚¬Å¡If you are dreaming ÃƒÂ°Ã…Â¸Ã¢â‚¬â„¢Ã‚Â­ Make sure your dream bigÃƒÂ°Ã…Â¸Ã¢â‚¬ÂÃ‚Â±ÃƒÂ°Ã…Â¸Ã…Â¡Ã‚Â©#viral #trending #popular #invert.mp4",
+          "title": "Selected film / 04",
+          "categories": [
+            "sawal"
+          ],
+          "duration": 24.4,
+          "width": 720,
+          "height": 1280,
+          "aspectRatio": 0.5625
+        },
+        {
+          "src": "/assets/library/video/video-05.mp4",
+          "poster": "/assets/library/posters/video-05.webp",
+          "source": "01-Music-Videos/Music-Video-01/song-shorts/Tere sadgi da hoor koi tor ni ÃƒÂ°Ã…Â¸Ã…â€™Ã‚Â±ÃƒÂ°Ã…Â¸Ã¢â‚¬Å“Ã‚Â¸BTS ÃƒÂ°Ã…Â¸Ã‚Â¥Ã‚Â¹ÃƒÂ°Ã…Â¸Ã‚Â¥Ã‚Â°#acting #viral #popular #invertisuniversity #explore #expl.mp4",
+          "title": "Selected film / 05",
+          "categories": [
+            "sawal"
+          ],
+          "duration": 15.7,
+          "width": 608,
+          "height": 1080,
+          "aspectRatio": 0.56296
+        },
+        {
+          "src": "/assets/library/video/video-06.mp4",
+          "poster": "/assets/library/posters/video-06.webp",
+          "source": "01-Music-Videos/Music-Video-01/vidssave.com Sawal - The Music Junction _ Paras Pal, JOHNNYY _ 720P.mp4",
+          "title": "Selected film / 06",
+          "categories": [
+            "sawal"
+          ],
+          "duration": 215.27,
+          "width": 1280,
+          "height": 720,
+          "aspectRatio": 1.77778
+        }
+      ],
+      "cover": "/assets/images/sawal-poster.webp"
+    },
+    {
+      "slug": "nazdikiyan",
+      "title": "NAZDIKIYAN",
+      "category": "MUSIC FILM",
+      "description": "A selected music-film story, short-form edits and behind-the-scenes moments.",
+      "images": [
+        {
+          "src": "/assets/images/nazdikiyan-poster.webp",
+          "source": "01-Music-Videos/Music-Video-02/MusicPoster/Nazdikiyan is out now!!!! go and watch it ÃƒÂ°Ã…Â¸Ã‚Â¥Ã‚Â° @themusicjunctiontmj link in bio ÃƒÂ°Ã…Â¸Ã¢â‚¬ËœÃ‚Â#newsong #post #po.jpg",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "nazdikiyan"
+          ],
+          "width": 1400,
+          "height": 1750
+        }
+      ],
+      "videos": [
+        {
+          "src": "/assets/library/video/video-07.mp4",
+          "poster": "/assets/library/posters/video-07.webp",
+          "source": "01-Music-Videos/Music-Video-02/BTS/Finally completed ÃƒÂ°Ã…Â¸Ã¢â‚¬ËœÃ‚Â -NEW SONG- #newsong #bareilly #viral #popular #trending #bareilly #invertisu.mp4",
+          "title": "Selected film / 07",
+          "categories": [
+            "nazdikiyan"
+          ],
+          "duration": 24.8,
+          "width": 720,
+          "height": 1280,
+          "aspectRatio": 0.5625
+        },
+        {
+          "src": "/assets/library/video/video-08.mp4",
+          "poster": "/assets/library/posters/video-08.webp",
+          "source": "01-Music-Videos/Music-Video-02/BTS/Shoot time BtsÃƒÂ°Ã…Â¸Ã‚Â¤Ã‚Â£ÃƒÂ°Ã…Â¸Ã‚Â¤Ã‚Â#viral #trending #reels.mp4",
+          "title": "Selected film / 08",
+          "categories": [
+            "nazdikiyan"
+          ],
+          "duration": 27,
+          "width": 720,
+          "height": 1280,
+          "aspectRatio": 0.5625
+        },
+        {
+          "src": "/assets/library/video/video-09.mp4",
+          "poster": "/assets/library/posters/video-09.webp",
+          "source": "01-Music-Videos/Music-Video-02/BTS/Song shooting - new song - music video - Bts -#viral #trending #explore #explore #bareilly #tren.mp4",
+          "title": "Selected film / 09",
+          "categories": [
+            "nazdikiyan"
+          ],
+          "duration": 37.63,
+          "width": 720,
+          "height": 1280,
+          "aspectRatio": 0.5625
+        },
+        {
+          "src": "/assets/library/video/video-10.mp4",
+          "poster": "/assets/library/posters/video-10.webp",
+          "source": "01-Music-Videos/Music-Video-02/MusicShorts/Check out new songÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â link in bioÃƒÂ°Ã…Â¸Ã¢â‚¬ÂÃ¢â‚¬â€#viral #trending #profile #explorepageÃƒÂ¢Ã…â€œÃ‚Â¨ #invertisuniversity #po.mp4",
+          "title": "Selected film / 10",
+          "categories": [
+            "nazdikiyan"
+          ],
+          "duration": 28.97,
+          "width": 720,
+          "height": 1280,
+          "aspectRatio": 0.5625
+        },
+        {
+          "src": "/assets/library/video/video-11.mp4",
+          "poster": "/assets/library/posters/video-11.webp",
+          "source": "01-Music-Videos/Music-Video-02/MusicShorts/Check this out on YT and show some loveÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚ÂÃƒÂ°Ã…Â¸Ã¢â‚¬ÂÃ¢â‚¬â€link in bioÃƒÂ°Ã…Â¸Ã¢â‚¬ËœÃ‚Â#viral #trending #popular #invertisunivers.mp4",
+          "title": "Selected film / 11",
+          "categories": [
+            "nazdikiyan"
+          ],
+          "duration": 37,
+          "width": 720,
+          "height": 1280,
+          "aspectRatio": 0.5625
+        },
+        {
+          "src": "/assets/library/video/video-12.mp4",
+          "poster": "/assets/library/posters/video-12.webp",
+          "source": "01-Music-Videos/Music-Video-02/NAZDIKIYAN  PARAS JOHNNY  YASH RAJ  THE MUSIC JUNCTION  BEST BOND EVER.mp4",
+          "title": "Selected film / 12",
+          "categories": [
+            "nazdikiyan"
+          ],
+          "duration": 190.3,
+          "width": 1280,
+          "height": 720,
+          "aspectRatio": 1.77778
+        }
+      ],
+      "cover": "/assets/images/nazdikiyan-poster.webp"
+    },
+    {
+      "slug": "cinematic-reels",
+      "title": "CINEMATIC REELS",
+      "category": "MOVING IMAGE",
+      "description": "Selected short-form visual studies from the available reel archive.",
+      "images": [],
+      "videos": [
+        {
+          "src": "/assets/library/video/video-13.mp4",
+          "poster": "/assets/library/posters/video-13.webp",
+          "source": "03-Cinematic-Reels/Saiyaara-Recreation/Humsafar ÃƒÂ¢Ã¢â€žÂ¢Ã‚Â¥ÃƒÂ¯Ã‚Â¸Ã‚Â#viral #trendingsongÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â #humsafar #popular #acting #explorepageÃƒâ„¢Ã¢â‚¬Â¹Ãƒâ„¢Ã¢â‚¬Â¹Ãƒâ„¢Ã¢â‚¬Â¹ #explorepageÃƒÂ¢Ã…â€œÃ‚Â¨ #news.mp4",
+          "title": "Selected film / 13",
+          "categories": [
+            "cinematic-reels"
+          ],
+          "duration": 32.77,
+          "width": 1080,
+          "height": 608,
+          "aspectRatio": 1.77632
+        },
+        {
+          "src": "/assets/library/video/video-14.mp4",
+          "poster": "/assets/library/posters/video-14.webp",
+          "source": "03-Cinematic-Reels/Saiyaara-Recreation/Saiyaara ÃƒÂ°Ã…Â¸Ã‹Å“Ã…â€™#viralreels #views #viralvideos #saiyaaraÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â #explorepageÃƒÂ¢Ã…â€œÃ‚Â¨ #trendingsongÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â #handmade #f.mp4",
+          "title": "Selected film / 14",
+          "categories": [
+            "cinematic-reels"
+          ],
+          "duration": 26.2,
+          "width": 608,
+          "height": 1080,
+          "aspectRatio": 0.56296
+        },
+        {
+          "src": "/assets/library/video/video-15.mp4",
+          "poster": "/assets/library/posters/video-15.webp",
+          "source": "03-Cinematic-Reels/Saiyaara-Recreation/Tum ho toh#virals #song #trendingrÃƒÆ’Ã‚Â©els #explorer #explorepageÃƒÂ¢Ã…â€œÃ‚Â¨ #invertisuniversity #bareilly #in.mp4",
+          "title": "Selected film / 15",
+          "categories": [
+            "cinematic-reels"
+          ],
+          "duration": 21.43,
+          "width": 608,
+          "height": 1080,
+          "aspectRatio": 0.56296
+        },
+        {
+          "src": "/assets/library/video/video-16.mp4",
+          "poster": "/assets/library/posters/video-16.webp",
+          "source": "03-Cinematic-Reels/Saiyaara-Recreation/ÃƒÂ°Ã…Â¸Ã‹Å“Ã¢â‚¬Å¾#saiyarasongÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â #viral #invertisuniversity #trending #popular #bareilly.mp4",
+          "title": "Selected film / 16",
+          "categories": [
+            "cinematic-reels"
+          ],
+          "duration": 17.52,
+          "width": 608,
+          "height": 1080,
+          "aspectRatio": 0.56296
+        }
+      ],
+      "cover": "/assets/library/posters/tuuuu-landscape.webp",
+      "heroVideo": {
+        "src": "/assets/library/video/video-47.mp4",
+        "poster": "/assets/library/posters/tuuuu-landscape.webp"
+      }
+    },
+    {
+      "slug": "brand-campaigns",
+      "title": "BRAND & PROMOTIONAL FILMS",
+      "category": "SELECTED PROMOTIONS",
+      "description": "Promotional video material from the available creative archive.",
+      "images": [],
+      "videos": [
+        {
+          "src": "/assets/library/video/video-17.mp4",
+          "poster": "/assets/library/posters/video-17.webp",
+          "source": "04-Brand-Promotions/Brand-Video-01/ÃƒÂ¢Ã‹Å“Ã‚Â ÃƒÂ¯Ã‚Â¸Ã‚Â.mp4",
+          "title": "Selected film / 17",
+          "categories": [
+            "brand-campaigns"
+          ],
+          "duration": 8.13,
+          "width": 608,
+          "height": 1080,
+          "aspectRatio": 0.56296
+        },
+        {
+          "src": "/assets/library/video/video-18.mp4",
+          "poster": "/assets/library/posters/video-18.webp",
+          "source": "04-Brand-Promotions/Brand-Video-02/IMG_9832.MOV",
+          "title": "Selected film / 18",
+          "categories": [
+            "brand-campaigns"
+          ],
+          "duration": 16.63,
+          "width": 608,
+          "height": 1080,
+          "aspectRatio": 0.56296
+        },
+        {
+          "src": "/assets/library/video/video-19.mp4",
+          "poster": "/assets/library/posters/video-19.webp",
+          "source": "04-Brand-Promotions/Brand-Video-03/Premium comfort, timeless style. ÃƒÂ°Ã…Â¸Ã¢â‚¬â„¢Ã¢â€žÂ¢ #tommyjeans.mp4",
+          "title": "Selected film / 19",
+          "categories": [
+            "brand-campaigns"
+          ],
+          "duration": 26.23,
+          "width": 608,
+          "height": 1080,
+          "aspectRatio": 0.56296
+        }
+      ],
+      "cover": "/assets/library/posters/video-18.webp"
+    },
+    {
+      "slug": "modelling",
+      "title": "MODELLING",
+      "category": "PORTFOLIO & DIGITALS",
+      "description": "Selected portraits, digitals and modelling footage.",
+      "images": [
+        {
+          "src": "/assets/images/blue-kurta-profile.webp",
+          "source": "05-Modeling/Modeling-Photos/IMG_2302.HEIC",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "modelling"
+          ],
+          "width": 1600,
+          "height": 2134
+        },
+        {
+          "src": "/assets/library/images/photo-04.webp",
+          "source": "05-Modeling/Modeling-Photos/IMG_2303.HEIC",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "modelling"
+          ],
+          "width": 1425,
+          "height": 1900
+        },
+        {
+          "src": "/assets/library/images/photo-05.webp",
+          "source": "05-Modeling/Modeling-Photos/IMG_2358.HEIC",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "modelling"
+          ],
+          "width": 1425,
+          "height": 1900
+        },
+        {
+          "src": "/assets/library/images/photo-06.webp",
+          "source": "05-Modeling/Modeling-Photos/IMG_2361.HEIC",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "modelling"
+          ],
+          "width": 1425,
+          "height": 1900
+        },
+        {
+          "src": "/assets/library/images/photo-07.webp",
+          "source": "05-Modeling/Modeling-Photos/IMG_2366.HEIC",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "modelling"
+          ],
+          "width": 1425,
+          "height": 1900
+        },
+        {
+          "src": "/assets/library/images/photo-08.webp",
+          "source": "05-Modeling/Modeling-Photos/IMG_2367.HEIC",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "modelling"
+          ],
+          "width": 1425,
+          "height": 1900
+        },
+        {
+          "src": "/assets/images/hero-blue-kurta.webp",
+          "source": "05-Modeling/Modeling-Photos/IMG_2368.HEIC",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "modelling"
+          ],
+          "width": 2000,
+          "height": 2667
+        },
+        {
+          "src": "/assets/images/blue-kurta-portrait.webp",
+          "source": "05-Modeling/Modeling-Photos/IMG_2369.HEIC",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "modelling"
+          ],
+          "width": 1600,
+          "height": 2133
+        },
+        {
+          "src": "/assets/library/images/photo-11.webp",
+          "source": "05-Modeling/Modeling-Photos/IMG_2372.HEIC",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "modelling"
+          ],
+          "width": 1425,
+          "height": 1900
+        },
+        {
+          "src": "/images/model/IMG_8613.PNG",
+          "source": "05-Modeling/Modeling-Photos/IMG_8613.PNG",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "modelling"
+          ],
+          "width": 1085,
+          "height": 1450
+        },
+        {
+          "src": "/images/model/IMG_8629.JPG.jpeg",
+          "source": "05-Modeling/Modeling-Photos/IMG_8629.JPG.jpeg",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "modelling"
+          ],
+          "width": 4160,
+          "height": 6240
+        },
+        {
+          "src": "/images/model/IMG_8630.JPG.jpeg",
+          "source": "05-Modeling/Modeling-Photos/IMG_8630.JPG.jpeg",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "modelling"
+          ],
+          "width": 4160,
+          "height": 6240
+        },
+        {
+          "src": "/images/model/IMG_8633.JPG.jpeg",
+          "source": "05-Modeling/Modeling-Photos/IMG_8633.JPG.jpeg",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "modelling"
+          ],
+          "width": 4160,
+          "height": 6240
+        },
+        {
+          "src": "/images/model/IMG_8634.JPG.jpeg",
+          "source": "05-Modeling/Modeling-Photos/IMG_8634.JPG.jpeg",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "modelling"
+          ],
+          "width": 4160,
+          "height": 6240
+        },
+        {
+          "src": "/images/model/IMG_8635.JPG.jpeg",
+          "source": "05-Modeling/Modeling-Photos/IMG_8635.JPG.jpeg",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "modelling"
+          ],
+          "width": 4160,
+          "height": 6240
+        },
+        {
+          "src": "/images/model/IMG_8636.JPG.jpeg",
+          "source": "05-Modeling/Modeling-Photos/IMG_8636.JPG.jpeg",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "modelling"
+          ],
+          "width": 4160,
+          "height": 6240
+        },
+        {
+          "src": "/images/model/IMG_8637.JPG.jpeg",
+          "source": "05-Modeling/Modeling-Photos/IMG_8637.JPG.jpeg",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "modelling"
+          ],
+          "width": 4160,
+          "height": 6240
+        },
+        {
+          "src": "/images/model/IMG_8638.JPG.jpeg",
+          "source": "05-Modeling/Modeling-Photos/IMG_8638.JPG.jpeg",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "modelling"
+          ],
+          "width": 4160,
+          "height": 6240
+        },
+        {
+          "src": "/images/model/IMG_8641.JPG.jpeg",
+          "source": "05-Modeling/Modeling-Photos/IMG_8641.JPG.jpeg",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "modelling"
+          ],
+          "width": 4160,
+          "height": 6240
+        }
+      ],
+      "videos": [
+        {
+          "src": "/assets/library/video/video-20.mp4",
+          "poster": "/assets/library/posters/video-20.webp",
+          "source": "05-Modeling/Modeling-Videos/IMG_2405.MOV",
+          "title": "Selected film / 20",
+          "categories": [
+            "modelling"
+          ],
+          "duration": 31.6,
+          "width": 608,
+          "height": 1080,
+          "aspectRatio": 0.56296
+        },
+        {
+          "src": "/assets/library/video/video-21.mp4",
+          "poster": "/assets/library/posters/video-21.webp",
+          "source": "05-Modeling/Modeling-Videos/IMG_2407.MOV",
+          "title": "Selected film / 21",
+          "categories": [
+            "modelling"
+          ],
+          "duration": 31.6,
+          "width": 608,
+          "height": 1080,
+          "aspectRatio": 0.56296
+        }
+      ],
+      "cover": "/assets/images/modelling-red-full.webp"
+    },
+    {
+      "slug": "movement",
+      "title": "WALKING & MOVEMENT",
+      "category": "FORM IN MOTION",
+      "description": "Selected walking reels and performance-led short-form studies.",
+      "images": [],
+      "videos": [
+        {
+          "src": "/assets/library/video/video-22.mp4",
+          "poster": "/assets/library/posters/video-22.webp",
+          "source": "05-Modeling/Walking-Reels/Abhi toh meri entry he nhi hui hÃƒÂ°Ã…Â¸Ã¢â‚¬â„¢Ã¢â€šÂ¬#viral #invertisuniversity #trendingreels #popular #exolorepage.mp4",
+          "title": "Selected film / 22",
+          "categories": [
+            "movement"
+          ],
+          "duration": 17.8,
+          "width": 608,
+          "height": 1080,
+          "aspectRatio": 0.56296
+        },
+        {
+          "src": "/assets/library/video/video-23.mp4",
+          "poster": "/assets/library/posters/video-23.webp",
+          "source": "05-Modeling/Walking-Reels/AQM-98_zfzyXP7jQyIaZoJUhlCeZrBPpjPwlt6j8UeRHthSAJ_Qb9eYK7G0hv4dsWxRfUpslF0-HIURBkKGKSTSIVgFdEXql.mp4",
+          "title": "Selected film / 23",
+          "categories": [
+            "movement"
+          ],
+          "duration": 18.33,
+          "width": 608,
+          "height": 1080,
+          "aspectRatio": 0.56296
+        },
+        {
+          "src": "/assets/library/video/video-24.mp4",
+          "poster": "/assets/library/posters/video-24.webp",
+          "source": "05-Modeling/Walking-Reels/Chalti h kya 9 s 12 ÃƒÂ°Ã…Â¸Ã‹Å“Ã‚Â.mp4",
+          "title": "Selected film / 24",
+          "categories": [
+            "movement"
+          ],
+          "duration": 16.07,
+          "width": 608,
+          "height": 1080,
+          "aspectRatio": 0.56296
+        },
+        {
+          "src": "/assets/library/video/video-25.mp4",
+          "poster": "/assets/library/posters/video-25.webp",
+          "source": "05-Modeling/Walking-Reels/Check out sharmeelaÃƒÂ°Ã…Â¸Ã‹Å“Ã¢â‚¬Â°ÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â#explore #explorepageÃƒÂ¢Ã…â€œÃ‚Â¨ #exploremore #explorepageedit #trend #viral #trendi.mp4",
+          "title": "Selected film / 25",
+          "categories": [
+            "movement"
+          ],
+          "duration": 14.3,
+          "width": 608,
+          "height": 1080,
+          "aspectRatio": 0.56296
+        },
+        {
+          "src": "/assets/library/video/video-26.mp4",
+          "poster": "/assets/library/posters/video-26.webp",
+          "source": "05-Modeling/Walking-Reels/i know you missed me ..#viral #yashraj #foryou #relatable.mp4",
+          "title": "Selected film / 26",
+          "categories": [
+            "movement"
+          ],
+          "duration": 21.37,
+          "width": 608,
+          "height": 1080,
+          "aspectRatio": 0.56296
+        },
+        {
+          "src": "/assets/library/video/video-27.mp4",
+          "poster": "/assets/library/posters/video-27.webp",
+          "source": "05-Modeling/Walking-Reels/kya keh kar gaya tha shayar wo sayanaÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¦#yashraj #viral #brokenheart #invertisuniversity #bareilly.mp4",
+          "title": "Selected film / 27",
+          "categories": [
+            "movement"
+          ],
+          "duration": 29.03,
+          "width": 608,
+          "height": 1080,
+          "aspectRatio": 0.56296
+        },
+        {
+          "src": "/assets/library/video/video-28.mp4",
+          "poster": "/assets/library/posters/video-28.webp",
+          "source": "05-Modeling/Walking-Reels/NoormahalÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â_ÃƒÂ°Ã…Â¸Ã‚Â©Ã‚Â¹#viral #trending #explore #instagram #bareilly.mp4",
+          "title": "Selected film / 28",
+          "categories": [
+            "movement"
+          ],
+          "duration": 12.07,
+          "width": 608,
+          "height": 1080,
+          "aspectRatio": 0.56296
+        },
+        {
+          "src": "/assets/library/video/video-29.mp4",
+          "poster": "/assets/library/posters/video-29.webp",
+          "source": "05-Modeling/Walking-Reels/RaanjhanaÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â#viralreels #creator #trending #vlogger.mp4",
+          "title": "Selected film / 29",
+          "categories": [
+            "movement"
+          ],
+          "duration": 25.9,
+          "width": 608,
+          "height": 1080,
+          "aspectRatio": 0.56296
+        },
+        {
+          "src": "/assets/library/video/video-30.mp4",
+          "poster": "/assets/library/posters/video-30.webp",
+          "source": "05-Modeling/Walking-Reels/SafarÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚ÂÃƒÂ°Ã…Â¸Ã‚Â«Ã‚Â #viral #invertisuniversity #trendingreels #trending #popular #explorepageÃƒÂ¢Ã…â€œÃ‚Â¨ #explore #exp.mp4",
+          "title": "Selected film / 30",
+          "categories": [
+            "movement"
+          ],
+          "duration": 12.1,
+          "width": 1080,
+          "height": 608,
+          "aspectRatio": 1.77632
+        },
+        {
+          "src": "/assets/library/video/video-31.mp4",
+          "poster": "/assets/library/posters/video-31.webp",
+          "source": "05-Modeling/Walking-Reels/This song is literally me ÃƒÂ°Ã…Â¸Ã‚Â«Ã‚Â£ÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â#modelshoot #style #trending #look #fashion.mp4",
+          "title": "Selected film / 31",
+          "categories": [
+            "movement"
+          ],
+          "duration": 22.37,
+          "width": 608,
+          "height": 1080,
+          "aspectRatio": 0.56296
+        },
+        {
+          "src": "/assets/library/video/video-32.mp4",
+          "poster": "/assets/library/posters/video-32.webp",
+          "source": "05-Modeling/Walking-Reels/WALKÃƒÂ°Ã…Â¸Ã¢â‚¬ËœÃ¢â€šÂ¬ (freshers look) ÃƒÂ°Ã…Â¸Ã¢â‚¬ÂÃ‚Â¥ #viral #trending #invertisuniversity #popular #explore #yashraj.mp4",
+          "title": "Selected film / 32",
+          "categories": [
+            "movement"
+          ],
+          "duration": 17.07,
+          "width": 608,
+          "height": 1080,
+          "aspectRatio": 0.56296
+        },
+        {
+          "src": "/assets/library/video/video-33.mp4",
+          "poster": "/assets/library/posters/video-33.webp",
+          "source": "07-Other-Professional-Work/Adat s majburÃƒÂ°Ã…Â¸Ã¢â€žÂ¢Ã¢â‚¬Å¡_ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬ÂÃƒÂ¯Ã‚Â¸Ã‚Â nhi sareef hu ÃƒÂ°Ã…Â¸Ã‚Â¥Ã‚Â²#viral #trending #reels #instagram #popular #model #instagood #.mp4",
+          "title": "Creative reel 33",
+          "categories": [
+            "movement"
+          ],
+          "duration": 15.17,
+          "width": 608,
+          "height": 1080,
+          "aspectRatio": 0.562962962962963
+        }
+      ],
+      "cover": "/assets/library/posters/video-31.webp"
+    },
+    {
+      "slug": "editorial",
+      "title": "EDITORIAL PHOTOGRAPHY",
+      "category": "SELECTED PORTRAITS",
+      "description": "Portrait, black-and-white, editorial and full-body photographs.",
+      "images": [
+        {
+          "src": "/assets/images/editorial-monochrome.webp",
+          "source": "06-Photography/Black-White/805731976_18346041148284225_866829388047763316_n.jpg",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "editorial"
+          ],
+          "width": 1600,
+          "height": 1940
+        },
+        {
+          "src": "/assets/library/images/photo-23.webp",
+          "source": "06-Photography/Black-White/ÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â_ÃƒÂ°Ã…Â¸Ã¢â‚¬ÂÃ‚Â¥#pictureoftheday #yashraj #model #formal #trend (1).jpg",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "editorial"
+          ],
+          "width": 1170,
+          "height": 1560
+        },
+        {
+          "src": "/assets/library/images/photo-24.webp",
+          "source": "06-Photography/Black-White/ÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â_ÃƒÂ°Ã…Â¸Ã¢â‚¬ÂÃ‚Â¥#pictureoftheday #yashraj #model #formal #trend.jpg",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "editorial"
+          ],
+          "width": 1170,
+          "height": 1560
+        },
+        {
+          "src": "/assets/images/editorial-outdoor.webp",
+          "source": "06-Photography/Editorial/y2.jpg",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "editorial"
+          ],
+          "width": 1440,
+          "height": 1920
+        },
+        {
+          "src": "/assets/library/images/photo-28.webp",
+          "source": "06-Photography/Editorial/ÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â_ÃƒÂ°Ã…Â¸Ã‚Â©Ã‚Â¹  #yashraj (1).jpg",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "editorial"
+          ],
+          "width": 1440,
+          "height": 1800
+        },
+        {
+          "src": "/assets/images/editorial-portrait.webp",
+          "source": "06-Photography/Editorial/ÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â_ÃƒÂ°Ã…Â¸Ã‚Â©Ã‚Â¹  #yashraj.jpg",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "editorial"
+          ],
+          "width": 1242,
+          "height": 1552
+        },
+        {
+          "src": "/assets/library/images/photo-30.webp",
+          "source": "06-Photography/Editorial/ÃƒÂ°Ã…Â¸Ã…Â½Ã¢â€šÂ¬ (1).jpg",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "editorial"
+          ],
+          "width": 1024,
+          "height": 1365
+        },
+        {
+          "src": "/assets/library/images/photo-31.webp",
+          "source": "06-Photography/Editorial/ÃƒÂ°Ã…Â¸Ã…Â½Ã¢â€šÂ¬ (2).jpg",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "editorial"
+          ],
+          "width": 1024,
+          "height": 1365
+        },
+        {
+          "src": "/assets/library/images/photo-32.webp",
+          "source": "06-Photography/Editorial/ÃƒÂ°Ã…Â¸Ã…Â½Ã¢â€šÂ¬.jpg",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "editorial"
+          ],
+          "width": 1024,
+          "height": 1365
+        },
+        {
+          "src": "/assets/library/images/photo-33.webp",
+          "source": "06-Photography/Editorial/ÃƒÂ°Ã…Â¸Ã‚Â¥Ã¢â€šÂ¬ÃƒÂ¢Ã…â€œÃ‚Â¨#viral #picture #pic #trending (1).jpg",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "editorial"
+          ],
+          "width": 1440,
+          "height": 1800
+        },
+        {
+          "src": "/assets/library/images/photo-34.webp",
+          "source": "06-Photography/Full-Body/Happy Diwali guysÃƒÂ°Ã…Â¸Ã…Â½Ã¢â€šÂ¬ÃƒÂ°Ã…Â¸Ã‚Â¤Ã‚Â (1).jpg",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "editorial"
+          ],
+          "width": 1425,
+          "height": 1900
+        },
+        {
+          "src": "/assets/library/images/photo-35.webp",
+          "source": "06-Photography/Full-Body/Happy Diwali guysÃƒÂ°Ã…Â¸Ã…Â½Ã¢â€šÂ¬ÃƒÂ°Ã…Â¸Ã‚Â¤Ã‚Â (2).jpg",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "editorial"
+          ],
+          "width": 1425,
+          "height": 1900
+        },
+        {
+          "src": "/assets/library/images/photo-36.webp",
+          "source": "06-Photography/Full-Body/Happy Diwali guysÃƒÂ°Ã…Â¸Ã…Â½Ã¢â€šÂ¬ÃƒÂ°Ã…Â¸Ã‚Â¤Ã‚Â.jpg",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "editorial"
+          ],
+          "width": 1425,
+          "height": 1900
+        },
+        {
+          "src": "/assets/images/editorial-full-length.webp",
+          "source": "06-Photography/Full-Body/IMG_8707.HEIC",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "editorial"
+          ],
+          "width": 1600,
+          "height": 2133
+        },
+        {
+          "src": "/assets/library/images/photo-39.webp",
+          "source": "06-Photography/Full-Body/STUDENT OF THE YEARÃƒÂ°Ã…Â¸Ã¢â‚¬ËœÃ¢â€šÂ¬ÃƒÂ°Ã…Â¸Ã‚Â«Ã¢â€šÂ¬ (1).jpg",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "editorial"
+          ],
+          "width": 1425,
+          "height": 1900
+        },
+        {
+          "src": "/assets/library/images/photo-40.webp",
+          "source": "06-Photography/Full-Body/STUDENT OF THE YEARÃƒÂ°Ã…Â¸Ã¢â‚¬ËœÃ¢â€šÂ¬ÃƒÂ°Ã…Â¸Ã‚Â«Ã¢â€šÂ¬ (2).jpg",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "editorial"
+          ],
+          "width": 1425,
+          "height": 1900
+        },
+        {
+          "src": "/assets/library/images/photo-41.webp",
+          "source": "06-Photography/Full-Body/STUDENT OF THE YEARÃƒÂ°Ã…Â¸Ã¢â‚¬ËœÃ¢â€šÂ¬ÃƒÂ°Ã…Â¸Ã‚Â«Ã¢â€šÂ¬ (3).jpg",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "editorial"
+          ],
+          "width": 1425,
+          "height": 1900
+        },
+        {
+          "src": "/assets/library/images/photo-42.webp",
+          "source": "06-Photography/Full-Body/STUDENT OF THE YEARÃƒÂ°Ã…Â¸Ã¢â‚¬ËœÃ¢â€šÂ¬ÃƒÂ°Ã…Â¸Ã‚Â«Ã¢â€šÂ¬.jpg",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "editorial"
+          ],
+          "width": 1425,
+          "height": 1900
+        },
+        {
+          "src": "/assets/library/images/photo-43.webp",
+          "source": "06-Photography/Full-Body/y1.jpg",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "editorial"
+          ],
+          "width": 1425,
+          "height": 1900
+        },
+        {
+          "src": "/assets/library/images/photo-44.webp",
+          "source": "06-Photography/Full-Body/y3.jpg",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "editorial"
+          ],
+          "width": 1425,
+          "height": 1900
+        },
+        {
+          "src": "/assets/library/images/photo-45.webp",
+          "source": "06-Photography/Full-Body/ÃƒÂ°Ã…Â¸Ã‚Â¥Ã¢â€šÂ¬ÃƒÂ¢Ã…â€œÃ‚Â¨#viral #picture #pic #trending.jpg",
+          "alt": "Yash Raj selected photograph",
+          "categories": [
+            "editorial"
+          ],
+          "width": 1440,
+          "height": 1799
+        }
+      ],
+      "videos": [],
+      "cover": "/assets/images/editorial-monochrome.webp"
+    },
+    {
+      "slug": "behind-the-frame",
+      "title": "BEHIND THE FRAME",
+      "category": "PROCESS & PEOPLE",
+      "description": "Project-related behind-the-scenes footage remains with its original music film. Choose a project below to explore its archive.",
+      "images": [],
+      "videos": [],
+      "cover": "/assets/library/images/photo-23.webp"
+    },
+    {
+      "slug": "creative-reels",
+      "title": "CREATIVE REELS",
+      "category": "SHORT-FORM / CREATIVE",
+      "description": "Short-form creative reels selected from the wider archive.",
+      "cover": "/assets/library/posters/video-46.webp",
+      "images": [],
+      "videos": [
+        {
+          "src": "/assets/library/video/video-35.mp4",
+          "poster": "/assets/library/posters/video-35.webp",
+          "source": "07-Other-Professional-Work/KhairÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¦..#viral #emtional #heart #fyppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp.mp4",
+          "title": "Creative reel 35",
+          "categories": [
+            "creative-reels"
+          ],
+          "duration": 18.8,
+          "width": 608,
+          "height": 1080,
+          "aspectRatio": 0.562962962962963
+        },
+        {
+          "src": "/assets/library/video/video-36.mp4",
+          "poster": "/assets/library/posters/video-36.webp",
+          "source": "07-Other-Professional-Work/Kuch bhi kar lu yeh oudden wave of sadness mera picha nhi chordtiÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â_ÃƒÂ°Ã…Â¸Ã‚Â©Ã‚Â¹#ÃƒÂ¡Ã‚Â´Ã‚Â Ãƒâ€°Ã‚ÂªÃƒÅ Ã¢â€šÂ¬ÃƒÂ¡Ã‚Â´Ã¢â€šÂ¬ÃƒÅ Ã…Â¸ÃƒÂ¡Ã‚Â´Ã‹Å“ÃƒÂ¡Ã‚Â´Ã‚ÂsÃƒÂ¡Ã‚Â´Ã¢â‚¬Âº #reelsÃƒâ€žÃ‚Â±ndia #pop.mp4",
+          "title": "Creative reel 36",
+          "categories": [
+            "creative-reels"
+          ],
+          "duration": 17.73,
+          "width": 608,
+          "height": 1080,
+          "aspectRatio": 0.562962962962963
+        },
+        {
+          "src": "/assets/library/video/video-37.mp4",
+          "poster": "/assets/library/posters/video-37.webp",
+          "source": "07-Other-Professional-Work/Mussoorie sunset ÃƒÂ°Ã…Â¸Ã…Â½Ã¢â€šÂ¬#mussoorie #phadokiwadiyanÃƒÂ¢Ã¢â‚¬ÂºÃ‚Â°ÃƒÂ¯Ã‚Â¸Ã‚ÂÃƒÂ¢Ã‚ÂÃ‚Â¤ #popular #explorepage #trendingreels.mp4",
+          "title": "Creative reel 37",
+          "categories": [
+            "creative-reels"
+          ],
+          "duration": 26.47,
+          "width": 608,
+          "height": 1080,
+          "aspectRatio": 0.562962962962963
+        },
+        {
+          "src": "/assets/library/video/video-40.mp4",
+          "poster": "/assets/library/posters/video-40.webp",
+          "source": "07-Other-Professional-Work/Smjh lo ab tmmÃƒÂ°Ã…Â¸Ã‚Â¤Ã…â€™ÃƒÂ°Ã…Â¸Ã¢â‚¬â„¢Ã…â€™#roseday #viral #trending #valentinesweek #valentines.mp4",
+          "title": "Creative reel 40",
+          "categories": [
+            "creative-reels"
+          ],
+          "duration": 19.2,
+          "width": 608,
+          "height": 1080,
+          "aspectRatio": 0.562962962962963
+        },
+        {
+          "src": "/assets/library/video/video-42.mp4",
+          "poster": "/assets/library/posters/video-42.webp",
+          "source": "07-Other-Professional-Work/Vibe to h ÃƒÂ°Ã…Â¸Ã¢â‚¬ÂÃ‚Â¥.mp4",
+          "title": "Creative reel 42",
+          "categories": [
+            "creative-reels"
+          ],
+          "duration": 26.27,
+          "width": 608,
+          "height": 1080,
+          "aspectRatio": 0.562962962962963
+        },
+        {
+          "src": "/assets/library/video/video-43.mp4",
+          "poster": "/assets/library/posters/video-43.webp",
+          "source": "07-Other-Professional-Work/Wait for endÃƒÂ°Ã…Â¸Ã‹Å“Ã¢â‚¬Å¡ÃƒÂ°Ã…Â¸Ã‹Å“Ã¢â‚¬Å¡last m toh sir ko he l liyaÃƒÂ°Ã…Â¸Ã‹Å“Ã‚ÂÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â#viralreeÃƒâ€žÃ‚Âºs #trendingsongsÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â #exploremore #bareilly .mp4",
+          "title": "Creative reel 43",
+          "categories": [
+            "creative-reels"
+          ],
+          "duration": 16.2,
+          "width": 608,
+          "height": 1080,
+          "aspectRatio": 0.562962962962963
+        },
+        {
+          "src": "/assets/library/video/video-44.mp4",
+          "poster": "/assets/library/posters/video-44.webp",
+          "source": "07-Other-Professional-Work/When youre ignoring him and he pulled out this move ÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â_ÃƒÂ°Ã…Â¸Ã‚Â©Ã‚Â¹#acting #reel #viralvideos #college #ya.mp4",
+          "title": "Creative reel 44",
+          "categories": [
+            "creative-reels"
+          ],
+          "duration": 35.97,
+          "width": 608,
+          "height": 1080,
+          "aspectRatio": 0.562962962962963
+        },
+        {
+          "src": "/assets/library/video/video-45.mp4",
+          "poster": "/assets/library/posters/video-45.webp",
+          "source": "07-Other-Professional-Work/Yeah song mera liya he bna hÃƒÂ°Ã…Â¸Ã¢â€žÂ¢Ã¢â‚¬Å¾ÃƒÂ¢Ã¢â€žÂ¢Ã‚Â¥ÃƒÂ¯Ã‚Â¸Ã‚Â#viral #trending #popular #invertisuniversity #explore #explorepa.mp4",
+          "title": "Creative reel 45",
+          "categories": [
+            "creative-reels"
+          ],
+          "duration": 15.07,
+          "width": 608,
+          "height": 1080,
+          "aspectRatio": 0.562962962962963
+        },
+        {
+          "src": "/assets/library/video/video-46.mp4",
+          "poster": "/assets/library/posters/video-46.webp",
+          "source": "07-Other-Professional-Work/ÃƒÂ°Ã…Â¸Ã‹Å“Ã¢â€šÂ¬.mp4",
+          "title": "Creative reel 46",
+          "categories": [
+            "creative-reels"
+          ],
+          "duration": 19.15,
+          "width": 608,
+          "height": 1080,
+          "aspectRatio": 0.562962962962963
+        }
+      ]
+    },
+    {
+      "slug": "campus-events",
+      "title": "CAMPUS & TEAM",
+      "category": "CAMPUS / TEAM",
+      "description": "Selected campus, team and event material from the available creative archive.",
+      "cover": "/assets/library/posters/video-38.webp",
+      "images": [],
+      "videos": [
+        {
+          "src": "/assets/library/video/video-34.mp4",
+          "poster": "/assets/library/posters/video-34.webp",
+          "source": "07-Other-Professional-Work/Holi special ÃƒÂ°Ã…Â¸Ã‚Â«Ã‚Â¡ÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â#viralreeÃƒâ€žÃ‚Âºs #explorepage #trendingvideo #holi #bareilly.mp4",
+          "title": "Selected film / 34",
+          "categories": [
+            "campus-events"
+          ],
+          "duration": 32.17,
+          "width": 608,
+          "height": 1080,
+          "aspectRatio": 0.56296
+        },
+        {
+          "src": "/assets/library/video/video-38.mp4",
+          "poster": "/assets/library/posters/video-38.webp",
+          "source": "07-Other-Professional-Work/PR team rocksÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¦. Baaki sab shockedÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¦.#viral #prteam #explorepageÃƒÂ¢Ã…â€œÃ‚Â¨ #trendingreels #reelsinstagram.mp4",
+          "title": "Selected film / 38",
+          "categories": [
+            "campus-events"
+          ],
+          "duration": 12.23,
+          "width": 608,
+          "height": 1080,
+          "aspectRatio": 0.56296
+        },
+        {
+          "src": "/assets/library/video/video-39.mp4",
+          "poster": "/assets/library/posters/video-39.webp",
+          "source": "07-Other-Professional-Work/Quiet moves. Loud results.ÃƒÂ°Ã…Â¸Ã‹Å“Ã…Â¡ÃƒÂ°Ã…Â¸Ã‚Â«Ã‚Â¶#virals #bareilly #explorepage #trending #team.mp4",
+          "title": "Selected film / 39",
+          "categories": [
+            "campus-events"
+          ],
+          "duration": 22,
+          "width": 608,
+          "height": 1080,
+          "aspectRatio": 0.56296
+        },
+        {
+          "src": "/assets/library/video/video-41.mp4",
+          "poster": "/assets/library/posters/video-41.webp",
+          "source": "07-Other-Professional-Work/The bond of love & trust ÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â#futureuniversity#viral #explorepageÃƒÂ¢Ã…â€œÃ‚Â¨ #trending #trendingreels.mp4",
+          "title": "Selected film / 41",
+          "categories": [
+            "campus-events"
+          ],
+          "duration": 32.93,
+          "width": 608,
+          "height": 1080,
+          "aspectRatio": 0.56296
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "/assets/images/sawal-poster.webp",
+      "source": "01-Music-Videos/Music-Video-01/MusicPoster/The wait is over see you tomorrow at 11 am only on THE MUSIC JUNCTION link in bio ... #Swal #vi.webp",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "sawal"
+      ],
+      "width": 1400,
+      "height": 1475
+    },
+    {
+      "src": "/assets/images/nazdikiyan-poster.webp",
+      "source": "01-Music-Videos/Music-Video-02/MusicPoster/Nazdikiyan is out now!!!! go and watch it ÃƒÂ°Ã…Â¸Ã‚Â¥Ã‚Â° @themusicjunctiontmj link in bio ÃƒÂ°Ã…Â¸Ã¢â‚¬ËœÃ‚Â#newsong #post #po.jpg",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "nazdikiyan"
+      ],
+      "width": 1400,
+      "height": 1750
+    },
+    {
+      "src": "/assets/images/blue-kurta-profile.webp",
+      "source": "05-Modeling/Modeling-Photos/IMG_2302.HEIC",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "modelling"
+      ],
+      "width": 1600,
+      "height": 2134
+    },
+    {
+      "src": "/assets/library/images/photo-04.webp",
+      "source": "05-Modeling/Modeling-Photos/IMG_2303.HEIC",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "modelling"
+      ],
+      "width": 1425,
+      "height": 1900
+    },
+    {
+      "src": "/assets/library/images/photo-05.webp",
+      "source": "05-Modeling/Modeling-Photos/IMG_2358.HEIC",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "modelling"
+      ],
+      "width": 1425,
+      "height": 1900
+    },
+    {
+      "src": "/assets/library/images/photo-06.webp",
+      "source": "05-Modeling/Modeling-Photos/IMG_2361.HEIC",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "modelling"
+      ],
+      "width": 1425,
+      "height": 1900
+    },
+    {
+      "src": "/assets/library/images/photo-07.webp",
+      "source": "05-Modeling/Modeling-Photos/IMG_2366.HEIC",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "modelling"
+      ],
+      "width": 1425,
+      "height": 1900
+    },
+    {
+      "src": "/assets/library/images/photo-08.webp",
+      "source": "05-Modeling/Modeling-Photos/IMG_2367.HEIC",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "modelling"
+      ],
+      "width": 1425,
+      "height": 1900
+    },
+    {
+      "src": "/assets/images/hero-blue-kurta.webp",
+      "source": "05-Modeling/Modeling-Photos/IMG_2368.HEIC",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "modelling"
+      ],
+      "width": 2000,
+      "height": 2667
+    },
+    {
+      "src": "/assets/images/blue-kurta-portrait.webp",
+      "source": "05-Modeling/Modeling-Photos/IMG_2369.HEIC",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "modelling"
+      ],
+      "width": 1600,
+      "height": 2133
+    },
+    {
+      "src": "/assets/library/images/photo-11.webp",
+      "source": "05-Modeling/Modeling-Photos/IMG_2372.HEIC",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "modelling"
+      ],
+      "width": 1425,
+      "height": 1900
+    },
+    {
+      "src": "/images/model/IMG_8613.PNG",
+      "source": "05-Modeling/Modeling-Photos/IMG_8613.PNG",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "modelling"
+      ],
+      "width": 1085,
+      "height": 1450
+    },
+    {
+      "src": "/images/model/IMG_8629.JPG.jpeg",
+      "source": "05-Modeling/Modeling-Photos/IMG_8629.JPG.jpeg",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "modelling"
+      ],
+      "width": 4160,
+      "height": 6240
+    },
+    {
+      "src": "/images/model/IMG_8630.JPG.jpeg",
+      "source": "05-Modeling/Modeling-Photos/IMG_8630.JPG.jpeg",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "modelling"
+      ],
+      "width": 4160,
+      "height": 6240
+    },
+    {
+      "src": "/images/model/IMG_8633.JPG.jpeg",
+      "source": "05-Modeling/Modeling-Photos/IMG_8633.JPG.jpeg",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "modelling"
+      ],
+      "width": 4160,
+      "height": 6240
+    },
+    {
+      "src": "/images/model/IMG_8634.JPG.jpeg",
+      "source": "05-Modeling/Modeling-Photos/IMG_8634.JPG.jpeg",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "modelling"
+      ],
+      "width": 4160,
+      "height": 6240
+    },
+    {
+      "src": "/images/model/IMG_8635.JPG.jpeg",
+      "source": "05-Modeling/Modeling-Photos/IMG_8635.JPG.jpeg",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "modelling"
+      ],
+      "width": 4160,
+      "height": 6240
+    },
+    {
+      "src": "/images/model/IMG_8636.JPG.jpeg",
+      "source": "05-Modeling/Modeling-Photos/IMG_8636.JPG.jpeg",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "modelling"
+      ],
+      "width": 4160,
+      "height": 6240
+    },
+    {
+      "src": "/images/model/IMG_8637.JPG.jpeg",
+      "source": "05-Modeling/Modeling-Photos/IMG_8637.JPG.jpeg",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "modelling"
+      ],
+      "width": 4160,
+      "height": 6240
+    },
+    {
+      "src": "/images/model/IMG_8638.JPG.jpeg",
+      "source": "05-Modeling/Modeling-Photos/IMG_8638.JPG.jpeg",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "modelling"
+      ],
+      "width": 4160,
+      "height": 6240
+    },
+    {
+      "src": "/images/model/IMG_8641.JPG.jpeg",
+      "source": "05-Modeling/Modeling-Photos/IMG_8641.JPG.jpeg",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "modelling"
+      ],
+      "width": 4160,
+      "height": 6240
+    },
+    {
+      "src": "/assets/images/editorial-monochrome.webp",
+      "source": "06-Photography/Black-White/805731976_18346041148284225_866829388047763316_n.jpg",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "editorial"
+      ],
+      "width": 1600,
+      "height": 1940
+    },
+    {
+      "src": "/assets/library/images/photo-23.webp",
+      "source": "06-Photography/Black-White/ÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â_ÃƒÂ°Ã…Â¸Ã¢â‚¬ÂÃ‚Â¥#pictureoftheday #yashraj #model #formal #trend (1).jpg",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "editorial"
+      ],
+      "width": 1170,
+      "height": 1560
+    },
+    {
+      "src": "/assets/library/images/photo-24.webp",
+      "source": "06-Photography/Black-White/ÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â_ÃƒÂ°Ã…Â¸Ã¢â‚¬ÂÃ‚Â¥#pictureoftheday #yashraj #model #formal #trend.jpg",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "editorial"
+      ],
+      "width": 1170,
+      "height": 1560
+    },
+    {
+      "src": "/assets/library/images/photo-25.webp",
+      "source": "06-Photography/Editorial/My song ( sawal ) ÃƒÂ¢Ã‹Å“Ã‚ÂÃƒÂ¯Ã‚Â¸Ã‚Â#new #newsong #viral #explorepage #explore #bareilly (1).jpg",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "editorial",
+        "sawal"
+      ],
+      "width": 1170,
+      "height": 1463
+    },
+    {
+      "src": "/assets/library/images/photo-26.webp",
+      "source": "06-Photography/Editorial/My song ( sawal ) ÃƒÂ¢Ã‹Å“Ã‚ÂÃƒÂ¯Ã‚Â¸Ã‚Â#new #newsong #viral #explorepage #explore #bareilly.jpg",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "editorial",
+        "sawal"
+      ],
+      "width": 1170,
+      "height": 1463
+    },
+    {
+      "src": "/assets/images/editorial-outdoor.webp",
+      "source": "06-Photography/Editorial/y2.jpg",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "editorial"
+      ],
+      "width": 1440,
+      "height": 1920
+    },
+    {
+      "src": "/assets/library/images/photo-28.webp",
+      "source": "06-Photography/Editorial/ÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â_ÃƒÂ°Ã…Â¸Ã‚Â©Ã‚Â¹  #yashraj (1).jpg",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "editorial"
+      ],
+      "width": 1440,
+      "height": 1800
+    },
+    {
+      "src": "/assets/images/editorial-portrait.webp",
+      "source": "06-Photography/Editorial/ÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â_ÃƒÂ°Ã…Â¸Ã‚Â©Ã‚Â¹  #yashraj.jpg",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "editorial"
+      ],
+      "width": 1242,
+      "height": 1552
+    },
+    {
+      "src": "/assets/library/images/photo-30.webp",
+      "source": "06-Photography/Editorial/ÃƒÂ°Ã…Â¸Ã…Â½Ã¢â€šÂ¬ (1).jpg",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "editorial"
+      ],
+      "width": 1024,
+      "height": 1365
+    },
+    {
+      "src": "/assets/library/images/photo-31.webp",
+      "source": "06-Photography/Editorial/ÃƒÂ°Ã…Â¸Ã…Â½Ã¢â€šÂ¬ (2).jpg",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "editorial"
+      ],
+      "width": 1024,
+      "height": 1365
+    },
+    {
+      "src": "/assets/library/images/photo-32.webp",
+      "source": "06-Photography/Editorial/ÃƒÂ°Ã…Â¸Ã…Â½Ã¢â€šÂ¬.jpg",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "editorial"
+      ],
+      "width": 1024,
+      "height": 1365
+    },
+    {
+      "src": "/assets/library/images/photo-33.webp",
+      "source": "06-Photography/Editorial/ÃƒÂ°Ã…Â¸Ã‚Â¥Ã¢â€šÂ¬ÃƒÂ¢Ã…â€œÃ‚Â¨#viral #picture #pic #trending (1).jpg",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "editorial"
+      ],
+      "width": 1440,
+      "height": 1800
+    },
+    {
+      "src": "/assets/library/images/photo-34.webp",
+      "source": "06-Photography/Full-Body/Happy Diwali guysÃƒÂ°Ã…Â¸Ã…Â½Ã¢â€šÂ¬ÃƒÂ°Ã…Â¸Ã‚Â¤Ã‚Â (1).jpg",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "editorial"
+      ],
+      "width": 1425,
+      "height": 1900
+    },
+    {
+      "src": "/assets/library/images/photo-35.webp",
+      "source": "06-Photography/Full-Body/Happy Diwali guysÃƒÂ°Ã…Â¸Ã…Â½Ã¢â€šÂ¬ÃƒÂ°Ã…Â¸Ã‚Â¤Ã‚Â (2).jpg",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "editorial"
+      ],
+      "width": 1425,
+      "height": 1900
+    },
+    {
+      "src": "/assets/library/images/photo-36.webp",
+      "source": "06-Photography/Full-Body/Happy Diwali guysÃƒÂ°Ã…Â¸Ã…Â½Ã¢â€šÂ¬ÃƒÂ°Ã…Â¸Ã‚Â¤Ã‚Â.jpg",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "editorial"
+      ],
+      "width": 1425,
+      "height": 1900
+    },
+    {
+      "src": "/assets/images/editorial-full-length.webp",
+      "source": "06-Photography/Full-Body/IMG_8707.HEIC",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "editorial"
+      ],
+      "width": 1600,
+      "height": 2133
+    },
+    {
+      "src": "/assets/library/images/photo-38.webp",
+      "source": "06-Photography/Full-Body/My song ( sawal ) ÃƒÂ¢Ã‹Å“Ã‚ÂÃƒÂ¯Ã‚Â¸Ã‚Â#new #newsong #viral #explorepage #explore #bareilly (2).jpg",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "editorial",
+        "sawal"
+      ],
+      "width": 1170,
+      "height": 1463
+    },
+    {
+      "src": "/assets/library/images/photo-39.webp",
+      "source": "06-Photography/Full-Body/STUDENT OF THE YEARÃƒÂ°Ã…Â¸Ã¢â‚¬ËœÃ¢â€šÂ¬ÃƒÂ°Ã…Â¸Ã‚Â«Ã¢â€šÂ¬ (1).jpg",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "editorial"
+      ],
+      "width": 1425,
+      "height": 1900
+    },
+    {
+      "src": "/assets/library/images/photo-40.webp",
+      "source": "06-Photography/Full-Body/STUDENT OF THE YEARÃƒÂ°Ã…Â¸Ã¢â‚¬ËœÃ¢â€šÂ¬ÃƒÂ°Ã…Â¸Ã‚Â«Ã¢â€šÂ¬ (2).jpg",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "editorial"
+      ],
+      "width": 1425,
+      "height": 1900
+    },
+    {
+      "src": "/assets/library/images/photo-41.webp",
+      "source": "06-Photography/Full-Body/STUDENT OF THE YEARÃƒÂ°Ã…Â¸Ã¢â‚¬ËœÃ¢â€šÂ¬ÃƒÂ°Ã…Â¸Ã‚Â«Ã¢â€šÂ¬ (3).jpg",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "editorial"
+      ],
+      "width": 1425,
+      "height": 1900
+    },
+    {
+      "src": "/assets/library/images/photo-42.webp",
+      "source": "06-Photography/Full-Body/STUDENT OF THE YEARÃƒÂ°Ã…Â¸Ã¢â‚¬ËœÃ¢â€šÂ¬ÃƒÂ°Ã…Â¸Ã‚Â«Ã¢â€šÂ¬.jpg",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "editorial"
+      ],
+      "width": 1425,
+      "height": 1900
+    },
+    {
+      "src": "/assets/library/images/photo-43.webp",
+      "source": "06-Photography/Full-Body/y1.jpg",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "editorial"
+      ],
+      "width": 1425,
+      "height": 1900
+    },
+    {
+      "src": "/assets/library/images/photo-44.webp",
+      "source": "06-Photography/Full-Body/y3.jpg",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "editorial"
+      ],
+      "width": 1425,
+      "height": 1900
+    },
+    {
+      "src": "/assets/library/images/photo-45.webp",
+      "source": "06-Photography/Full-Body/ÃƒÂ°Ã…Â¸Ã‚Â¥Ã¢â€šÂ¬ÃƒÂ¢Ã…â€œÃ‚Â¨#viral #picture #pic #trending.jpg",
+      "alt": "Yash Raj selected photograph",
+      "categories": [
+        "editorial"
+      ],
+      "width": 1440,
+      "height": 1799
+    }
+  ],
+  "videos": [
+    {
+      "src": "/assets/library/video/video-01.mp4",
+      "poster": "/assets/library/posters/video-01.webp",
+      "source": "01-Music-Videos/Music-Video-01/song-shorts/#sawal #themusicjunction #viralvideo #firstsong #saidmusicpresent.mp4",
+      "title": "Selected film / 01",
+      "categories": [
+        "sawal"
+      ],
+      "duration": 18.5,
+      "width": 720,
+      "height": 1280,
+      "aspectRatio": 0.5625
+    },
+    {
+      "src": "/assets/library/video/video-02.mp4",
+      "poster": "/assets/library/posters/video-02.webp",
+      "source": "01-Music-Videos/Music-Video-01/song-shorts/And now-ItÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢s me. My self. My time. My era. And my infinite aura ÃƒÂ°Ã…Â¸Ã¢â‚¬ËœÃ¢â‚¬ËœÃƒÂ¢Ã…â€œÃ‚Â¨(Day 1 shoot) #viral #trending.mp4",
+      "title": "Selected film / 02",
+      "categories": [
+        "sawal"
+      ],
+      "duration": 24,
+      "width": 720,
+      "height": 1280,
+      "aspectRatio": 0.5625
+    },
+    {
+      "src": "/assets/library/video/video-03.mp4",
+      "poster": "/assets/library/posters/video-03.webp",
+      "source": "01-Music-Videos/Music-Video-01/song-shorts/Full video on YouTube link in bio ÃƒÂ°Ã…Â¸Ã¢â‚¬ÂÃ¢â‚¬â€ÃƒÂ¢Ã¢â€žÂ¢Ã‚Â¥ÃƒÂ¯Ã‚Â¸Ã‚Â(Ankho m tere sabl h unka bnunga jawa m mana ki tu thi jaan (1).mp4",
+      "title": "Selected film / 03",
+      "categories": [
+        "sawal"
+      ],
+      "duration": 54.43,
+      "width": 720,
+      "height": 1280,
+      "aspectRatio": 0.5625
+    },
+    {
+      "src": "/assets/library/video/video-04.mp4",
+      "poster": "/assets/library/posters/video-04.webp",
+      "source": "01-Music-Videos/Music-Video-01/song-shorts/My first song ÃƒÂ°Ã…Â¸Ã¢â€žÂ¢Ã¢â‚¬Å¡If you are dreaming ÃƒÂ°Ã…Â¸Ã¢â‚¬â„¢Ã‚Â­ Make sure your dream bigÃƒÂ°Ã…Â¸Ã¢â‚¬ÂÃ‚Â±ÃƒÂ°Ã…Â¸Ã…Â¡Ã‚Â©#viral #trending #popular #invert.mp4",
+      "title": "Selected film / 04",
+      "categories": [
+        "sawal"
+      ],
+      "duration": 24.4,
+      "width": 720,
+      "height": 1280,
+      "aspectRatio": 0.5625
+    },
+    {
+      "src": "/assets/library/video/video-05.mp4",
+      "poster": "/assets/library/posters/video-05.webp",
+      "source": "01-Music-Videos/Music-Video-01/song-shorts/Tere sadgi da hoor koi tor ni ÃƒÂ°Ã…Â¸Ã…â€™Ã‚Â±ÃƒÂ°Ã…Â¸Ã¢â‚¬Å“Ã‚Â¸BTS ÃƒÂ°Ã…Â¸Ã‚Â¥Ã‚Â¹ÃƒÂ°Ã…Â¸Ã‚Â¥Ã‚Â°#acting #viral #popular #invertisuniversity #explore #expl.mp4",
+      "title": "Selected film / 05",
+      "categories": [
+        "sawal"
+      ],
+      "duration": 15.7,
+      "width": 608,
+      "height": 1080,
+      "aspectRatio": 0.56296
+    },
+    {
+      "src": "/assets/library/video/video-06.mp4",
+      "poster": "/assets/library/posters/video-06.webp",
+      "source": "01-Music-Videos/Music-Video-01/vidssave.com Sawal - The Music Junction _ Paras Pal, JOHNNYY _ 720P.mp4",
+      "title": "Selected film / 06",
+      "categories": [
+        "sawal"
+      ],
+      "duration": 215.27,
+      "width": 1280,
+      "height": 720,
+      "aspectRatio": 1.77778
+    },
+    {
+      "src": "/assets/library/video/video-07.mp4",
+      "poster": "/assets/library/posters/video-07.webp",
+      "source": "01-Music-Videos/Music-Video-02/BTS/Finally completed ÃƒÂ°Ã…Â¸Ã¢â‚¬ËœÃ‚Â -NEW SONG- #newsong #bareilly #viral #popular #trending #bareilly #invertisu.mp4",
+      "title": "Selected film / 07",
+      "categories": [
+        "nazdikiyan"
+      ],
+      "duration": 24.8,
+      "width": 720,
+      "height": 1280,
+      "aspectRatio": 0.5625
+    },
+    {
+      "src": "/assets/library/video/video-08.mp4",
+      "poster": "/assets/library/posters/video-08.webp",
+      "source": "01-Music-Videos/Music-Video-02/BTS/Shoot time BtsÃƒÂ°Ã…Â¸Ã‚Â¤Ã‚Â£ÃƒÂ°Ã…Â¸Ã‚Â¤Ã‚Â#viral #trending #reels.mp4",
+      "title": "Selected film / 08",
+      "categories": [
+        "nazdikiyan"
+      ],
+      "duration": 27,
+      "width": 720,
+      "height": 1280,
+      "aspectRatio": 0.5625
+    },
+    {
+      "src": "/assets/library/video/video-09.mp4",
+      "poster": "/assets/library/posters/video-09.webp",
+      "source": "01-Music-Videos/Music-Video-02/BTS/Song shooting - new song - music video - Bts -#viral #trending #explore #explore #bareilly #tren.mp4",
+      "title": "Selected film / 09",
+      "categories": [
+        "nazdikiyan"
+      ],
+      "duration": 37.63,
+      "width": 720,
+      "height": 1280,
+      "aspectRatio": 0.5625
+    },
+    {
+      "src": "/assets/library/video/video-10.mp4",
+      "poster": "/assets/library/posters/video-10.webp",
+      "source": "01-Music-Videos/Music-Video-02/MusicShorts/Check out new songÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â link in bioÃƒÂ°Ã…Â¸Ã¢â‚¬ÂÃ¢â‚¬â€#viral #trending #profile #explorepageÃƒÂ¢Ã…â€œÃ‚Â¨ #invertisuniversity #po.mp4",
+      "title": "Selected film / 10",
+      "categories": [
+        "nazdikiyan"
+      ],
+      "duration": 28.97,
+      "width": 720,
+      "height": 1280,
+      "aspectRatio": 0.5625
+    },
+    {
+      "src": "/assets/library/video/video-11.mp4",
+      "poster": "/assets/library/posters/video-11.webp",
+      "source": "01-Music-Videos/Music-Video-02/MusicShorts/Check this out on YT and show some loveÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚ÂÃƒÂ°Ã…Â¸Ã¢â‚¬ÂÃ¢â‚¬â€link in bioÃƒÂ°Ã…Â¸Ã¢â‚¬ËœÃ‚Â#viral #trending #popular #invertisunivers.mp4",
+      "title": "Selected film / 11",
+      "categories": [
+        "nazdikiyan"
+      ],
+      "duration": 37,
+      "width": 720,
+      "height": 1280,
+      "aspectRatio": 0.5625
+    },
+    {
+      "src": "/assets/library/video/video-12.mp4",
+      "poster": "/assets/library/posters/video-12.webp",
+      "source": "01-Music-Videos/Music-Video-02/NAZDIKIYAN  PARAS JOHNNY  YASH RAJ  THE MUSIC JUNCTION  BEST BOND EVER.mp4",
+      "title": "Selected film / 12",
+      "categories": [
+        "nazdikiyan"
+      ],
+      "duration": 190.3,
+      "width": 1280,
+      "height": 720,
+      "aspectRatio": 1.77778
+    },
+    {
+      "src": "/assets/library/video/video-13.mp4",
+      "poster": "/assets/library/posters/video-13.webp",
+      "source": "03-Cinematic-Reels/Saiyaara-Recreation/Humsafar ÃƒÂ¢Ã¢â€žÂ¢Ã‚Â¥ÃƒÂ¯Ã‚Â¸Ã‚Â#viral #trendingsongÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â #humsafar #popular #acting #explorepageÃƒâ„¢Ã¢â‚¬Â¹Ãƒâ„¢Ã¢â‚¬Â¹Ãƒâ„¢Ã¢â‚¬Â¹ #explorepageÃƒÂ¢Ã…â€œÃ‚Â¨ #news.mp4",
+      "title": "Selected film / 13",
+      "categories": [
+        "cinematic-reels"
+      ],
+      "duration": 32.77,
+      "width": 1080,
+      "height": 608,
+      "aspectRatio": 1.77632
+    },
+    {
+      "src": "/assets/library/video/video-14.mp4",
+      "poster": "/assets/library/posters/video-14.webp",
+      "source": "03-Cinematic-Reels/Saiyaara-Recreation/Saiyaara ÃƒÂ°Ã…Â¸Ã‹Å“Ã…â€™#viralreels #views #viralvideos #saiyaaraÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â #explorepageÃƒÂ¢Ã…â€œÃ‚Â¨ #trendingsongÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â #handmade #f.mp4",
+      "title": "Selected film / 14",
+      "categories": [
+        "cinematic-reels"
+      ],
+      "duration": 26.2,
+      "width": 608,
+      "height": 1080,
+      "aspectRatio": 0.56296
+    },
+    {
+      "src": "/assets/library/video/video-15.mp4",
+      "poster": "/assets/library/posters/video-15.webp",
+      "source": "03-Cinematic-Reels/Saiyaara-Recreation/Tum ho toh#virals #song #trendingrÃƒÆ’Ã‚Â©els #explorer #explorepageÃƒÂ¢Ã…â€œÃ‚Â¨ #invertisuniversity #bareilly #in.mp4",
+      "title": "Selected film / 15",
+      "categories": [
+        "cinematic-reels"
+      ],
+      "duration": 21.43,
+      "width": 608,
+      "height": 1080,
+      "aspectRatio": 0.56296
+    },
+    {
+      "src": "/assets/library/video/video-16.mp4",
+      "poster": "/assets/library/posters/video-16.webp",
+      "source": "03-Cinematic-Reels/Saiyaara-Recreation/ÃƒÂ°Ã…Â¸Ã‹Å“Ã¢â‚¬Å¾#saiyarasongÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â #viral #invertisuniversity #trending #popular #bareilly.mp4",
+      "title": "Selected film / 16",
+      "categories": [
+        "cinematic-reels"
+      ],
+      "duration": 17.52,
+      "width": 608,
+      "height": 1080,
+      "aspectRatio": 0.56296
+    },
+    {
+      "src": "/assets/library/video/video-17.mp4",
+      "poster": "/assets/library/posters/video-17.webp",
+      "source": "04-Brand-Promotions/Brand-Video-01/ÃƒÂ¢Ã‹Å“Ã‚Â ÃƒÂ¯Ã‚Â¸Ã‚Â.mp4",
+      "title": "Selected film / 17",
+      "categories": [
+        "brand-campaigns"
+      ],
+      "duration": 8.13,
+      "width": 608,
+      "height": 1080,
+      "aspectRatio": 0.56296
+    },
+    {
+      "src": "/assets/library/video/video-18.mp4",
+      "poster": "/assets/library/posters/video-18.webp",
+      "source": "04-Brand-Promotions/Brand-Video-02/IMG_9832.MOV",
+      "title": "Selected film / 18",
+      "categories": [
+        "brand-campaigns"
+      ],
+      "duration": 16.63,
+      "width": 608,
+      "height": 1080,
+      "aspectRatio": 0.56296
+    },
+    {
+      "src": "/assets/library/video/video-19.mp4",
+      "poster": "/assets/library/posters/video-19.webp",
+      "source": "04-Brand-Promotions/Brand-Video-03/Premium comfort, timeless style. ÃƒÂ°Ã…Â¸Ã¢â‚¬â„¢Ã¢â€žÂ¢ #tommyjeans.mp4",
+      "title": "Selected film / 19",
+      "categories": [
+        "brand-campaigns"
+      ],
+      "duration": 26.23,
+      "width": 608,
+      "height": 1080,
+      "aspectRatio": 0.56296
+    },
+    {
+      "src": "/assets/library/video/video-20.mp4",
+      "poster": "/assets/library/posters/video-20.webp",
+      "source": "05-Modeling/Modeling-Videos/IMG_2405.MOV",
+      "title": "Selected film / 20",
+      "categories": [
+        "modelling"
+      ],
+      "duration": 31.6,
+      "width": 608,
+      "height": 1080,
+      "aspectRatio": 0.56296
+    },
+    {
+      "src": "/assets/library/video/video-21.mp4",
+      "poster": "/assets/library/posters/video-21.webp",
+      "source": "05-Modeling/Modeling-Videos/IMG_2407.MOV",
+      "title": "Selected film / 21",
+      "categories": [
+        "modelling"
+      ],
+      "duration": 31.6,
+      "width": 608,
+      "height": 1080,
+      "aspectRatio": 0.56296
+    },
+    {
+      "src": "/assets/library/video/video-22.mp4",
+      "poster": "/assets/library/posters/video-22.webp",
+      "source": "05-Modeling/Walking-Reels/Abhi toh meri entry he nhi hui hÃƒÂ°Ã…Â¸Ã¢â‚¬â„¢Ã¢â€šÂ¬#viral #invertisuniversity #trendingreels #popular #exolorepage.mp4",
+      "title": "Selected film / 22",
+      "categories": [
+        "movement"
+      ],
+      "duration": 17.8,
+      "width": 608,
+      "height": 1080,
+      "aspectRatio": 0.56296
+    },
+    {
+      "src": "/assets/library/video/video-23.mp4",
+      "poster": "/assets/library/posters/video-23.webp",
+      "source": "05-Modeling/Walking-Reels/AQM-98_zfzyXP7jQyIaZoJUhlCeZrBPpjPwlt6j8UeRHthSAJ_Qb9eYK7G0hv4dsWxRfUpslF0-HIURBkKGKSTSIVgFdEXql.mp4",
+      "title": "Selected film / 23",
+      "categories": [
+        "movement"
+      ],
+      "duration": 18.33,
+      "width": 608,
+      "height": 1080,
+      "aspectRatio": 0.56296
+    },
+    {
+      "src": "/assets/library/video/video-24.mp4",
+      "poster": "/assets/library/posters/video-24.webp",
+      "source": "05-Modeling/Walking-Reels/Chalti h kya 9 s 12 ÃƒÂ°Ã…Â¸Ã‹Å“Ã‚Â.mp4",
+      "title": "Selected film / 24",
+      "categories": [
+        "movement"
+      ],
+      "duration": 16.07,
+      "width": 608,
+      "height": 1080,
+      "aspectRatio": 0.56296
+    },
+    {
+      "src": "/assets/library/video/video-25.mp4",
+      "poster": "/assets/library/posters/video-25.webp",
+      "source": "05-Modeling/Walking-Reels/Check out sharmeelaÃƒÂ°Ã…Â¸Ã‹Å“Ã¢â‚¬Â°ÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â#explore #explorepageÃƒÂ¢Ã…â€œÃ‚Â¨ #exploremore #explorepageedit #trend #viral #trendi.mp4",
+      "title": "Selected film / 25",
+      "categories": [
+        "movement"
+      ],
+      "duration": 14.3,
+      "width": 608,
+      "height": 1080,
+      "aspectRatio": 0.56296
+    },
+    {
+      "src": "/assets/library/video/video-26.mp4",
+      "poster": "/assets/library/posters/video-26.webp",
+      "source": "05-Modeling/Walking-Reels/i know you missed me ..#viral #yashraj #foryou #relatable.mp4",
+      "title": "Selected film / 26",
+      "categories": [
+        "movement"
+      ],
+      "duration": 21.37,
+      "width": 608,
+      "height": 1080,
+      "aspectRatio": 0.56296
+    },
+    {
+      "src": "/assets/library/video/video-27.mp4",
+      "poster": "/assets/library/posters/video-27.webp",
+      "source": "05-Modeling/Walking-Reels/kya keh kar gaya tha shayar wo sayanaÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¦#yashraj #viral #brokenheart #invertisuniversity #bareilly.mp4",
+      "title": "Selected film / 27",
+      "categories": [
+        "movement"
+      ],
+      "duration": 29.03,
+      "width": 608,
+      "height": 1080,
+      "aspectRatio": 0.56296
+    },
+    {
+      "src": "/assets/library/video/video-28.mp4",
+      "poster": "/assets/library/posters/video-28.webp",
+      "source": "05-Modeling/Walking-Reels/NoormahalÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â_ÃƒÂ°Ã…Â¸Ã‚Â©Ã‚Â¹#viral #trending #explore #instagram #bareilly.mp4",
+      "title": "Selected film / 28",
+      "categories": [
+        "movement"
+      ],
+      "duration": 12.07,
+      "width": 608,
+      "height": 1080,
+      "aspectRatio": 0.56296
+    },
+    {
+      "src": "/assets/library/video/video-29.mp4",
+      "poster": "/assets/library/posters/video-29.webp",
+      "source": "05-Modeling/Walking-Reels/RaanjhanaÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â#viralreels #creator #trending #vlogger.mp4",
+      "title": "Selected film / 29",
+      "categories": [
+        "movement"
+      ],
+      "duration": 25.9,
+      "width": 608,
+      "height": 1080,
+      "aspectRatio": 0.56296
+    },
+    {
+      "src": "/assets/library/video/video-30.mp4",
+      "poster": "/assets/library/posters/video-30.webp",
+      "source": "05-Modeling/Walking-Reels/SafarÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚ÂÃƒÂ°Ã…Â¸Ã‚Â«Ã‚Â #viral #invertisuniversity #trendingreels #trending #popular #explorepageÃƒÂ¢Ã…â€œÃ‚Â¨ #explore #exp.mp4",
+      "title": "Selected film / 30",
+      "categories": [
+        "movement"
+      ],
+      "duration": 12.1,
+      "width": 1080,
+      "height": 608,
+      "aspectRatio": 1.77632
+    },
+    {
+      "src": "/assets/library/video/video-31.mp4",
+      "poster": "/assets/library/posters/video-31.webp",
+      "source": "05-Modeling/Walking-Reels/This song is literally me ÃƒÂ°Ã…Â¸Ã‚Â«Ã‚Â£ÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â#modelshoot #style #trending #look #fashion.mp4",
+      "title": "Selected film / 31",
+      "categories": [
+        "movement"
+      ],
+      "duration": 22.37,
+      "width": 608,
+      "height": 1080,
+      "aspectRatio": 0.56296
+    },
+    {
+      "src": "/assets/library/video/video-32.mp4",
+      "poster": "/assets/library/posters/video-32.webp",
+      "source": "05-Modeling/Walking-Reels/WALKÃƒÂ°Ã…Â¸Ã¢â‚¬ËœÃ¢â€šÂ¬ (freshers look) ÃƒÂ°Ã…Â¸Ã¢â‚¬ÂÃ‚Â¥ #viral #trending #invertisuniversity #popular #explore #yashraj.mp4",
+      "title": "Selected film / 32",
+      "categories": [
+        "movement"
+      ],
+      "duration": 17.07,
+      "width": 608,
+      "height": 1080,
+      "aspectRatio": 0.56296
+    },
+    {
+      "src": "/assets/library/video/video-33.mp4",
+      "poster": "/assets/library/posters/video-33.webp",
+      "source": "07-Other-Professional-Work/Adat s majburÃƒÂ°Ã…Â¸Ã¢â€žÂ¢Ã¢â‚¬Å¡_ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬ÂÃƒÂ¯Ã‚Â¸Ã‚Â nhi sareef hu ÃƒÂ°Ã…Â¸Ã‚Â¥Ã‚Â²#viral #trending #reels #instagram #popular #model #instagood #.mp4",
+      "title": "Selected film / 33",
+      "categories": [
+        "movement"
+      ],
+      "duration": 15.17,
+      "width": 608,
+      "height": 1080,
+      "aspectRatio": 0.56296
+    },
+    {
+      "src": "/assets/library/video/video-34.mp4",
+      "poster": "/assets/library/posters/video-34.webp",
+      "source": "07-Other-Professional-Work/Holi special ÃƒÂ°Ã…Â¸Ã‚Â«Ã‚Â¡ÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â#viralreeÃƒâ€žÃ‚Âºs #explorepage #trendingvideo #holi #bareilly.mp4",
+      "title": "Selected film / 34",
+      "categories": [
+        "campus-events"
+      ],
+      "duration": 32.17,
+      "width": 608,
+      "height": 1080,
+      "aspectRatio": 0.56296
+    },
+    {
+      "src": "/assets/library/video/video-35.mp4",
+      "poster": "/assets/library/posters/video-35.webp",
+      "source": "07-Other-Professional-Work/KhairÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¦..#viral #emtional #heart #fyppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp.mp4",
+      "title": "Selected film / 35",
+      "categories": [
+        "creative-reels"
+      ],
+      "duration": 18.8,
+      "width": 608,
+      "height": 1080,
+      "aspectRatio": 0.56296
+    },
+    {
+      "src": "/assets/library/video/video-36.mp4",
+      "poster": "/assets/library/posters/video-36.webp",
+      "source": "07-Other-Professional-Work/Kuch bhi kar lu yeh oudden wave of sadness mera picha nhi chordtiÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â_ÃƒÂ°Ã…Â¸Ã‚Â©Ã‚Â¹#ÃƒÂ¡Ã‚Â´Ã‚Â Ãƒâ€°Ã‚ÂªÃƒÅ Ã¢â€šÂ¬ÃƒÂ¡Ã‚Â´Ã¢â€šÂ¬ÃƒÅ Ã…Â¸ÃƒÂ¡Ã‚Â´Ã‹Å“ÃƒÂ¡Ã‚Â´Ã‚ÂsÃƒÂ¡Ã‚Â´Ã¢â‚¬Âº #reelsÃƒâ€žÃ‚Â±ndia #pop.mp4",
+      "title": "Selected film / 36",
+      "categories": [
+        "creative-reels"
+      ],
+      "duration": 17.73,
+      "width": 608,
+      "height": 1080,
+      "aspectRatio": 0.56296
+    },
+    {
+      "src": "/assets/library/video/video-37.mp4",
+      "poster": "/assets/library/posters/video-37.webp",
+      "source": "07-Other-Professional-Work/Mussoorie sunset ÃƒÂ°Ã…Â¸Ã…Â½Ã¢â€šÂ¬#mussoorie #phadokiwadiyanÃƒÂ¢Ã¢â‚¬ÂºÃ‚Â°ÃƒÂ¯Ã‚Â¸Ã‚ÂÃƒÂ¢Ã‚ÂÃ‚Â¤ #popular #explorepage #trendingreels.mp4",
+      "title": "Selected film / 37",
+      "categories": [
+        "creative-reels"
+      ],
+      "duration": 26.47,
+      "width": 608,
+      "height": 1080,
+      "aspectRatio": 0.56296
+    },
+    {
+      "src": "/assets/library/video/video-38.mp4",
+      "poster": "/assets/library/posters/video-38.webp",
+      "source": "07-Other-Professional-Work/PR team rocksÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¦. Baaki sab shockedÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¦.#viral #prteam #explorepageÃƒÂ¢Ã…â€œÃ‚Â¨ #trendingreels #reelsinstagram.mp4",
+      "title": "Selected film / 38",
+      "categories": [
+        "campus-events"
+      ],
+      "duration": 12.23,
+      "width": 608,
+      "height": 1080,
+      "aspectRatio": 0.56296
+    },
+    {
+      "src": "/assets/library/video/video-39.mp4",
+      "poster": "/assets/library/posters/video-39.webp",
+      "source": "07-Other-Professional-Work/Quiet moves. Loud results.ÃƒÂ°Ã…Â¸Ã‹Å“Ã…Â¡ÃƒÂ°Ã…Â¸Ã‚Â«Ã‚Â¶#virals #bareilly #explorepage #trending #team.mp4",
+      "title": "Selected film / 39",
+      "categories": [
+        "campus-events"
+      ],
+      "duration": 22,
+      "width": 608,
+      "height": 1080,
+      "aspectRatio": 0.56296
+    },
+    {
+      "src": "/assets/library/video/video-40.mp4",
+      "poster": "/assets/library/posters/video-40.webp",
+      "source": "07-Other-Professional-Work/Smjh lo ab tmmÃƒÂ°Ã…Â¸Ã‚Â¤Ã…â€™ÃƒÂ°Ã…Â¸Ã¢â‚¬â„¢Ã…â€™#roseday #viral #trending #valentinesweek #valentines.mp4",
+      "title": "Selected film / 40",
+      "categories": [
+        "creative-reels"
+      ],
+      "duration": 19.2,
+      "width": 608,
+      "height": 1080,
+      "aspectRatio": 0.56296
+    },
+    {
+      "src": "/assets/library/video/video-41.mp4",
+      "poster": "/assets/library/posters/video-41.webp",
+      "source": "07-Other-Professional-Work/The bond of love & trust ÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â#futureuniversity#viral #explorepageÃƒÂ¢Ã…â€œÃ‚Â¨ #trending #trendingreels.mp4",
+      "title": "Selected film / 41",
+      "categories": [
+        "campus-events"
+      ],
+      "duration": 32.93,
+      "width": 608,
+      "height": 1080,
+      "aspectRatio": 0.56296
+    },
+    {
+      "src": "/assets/library/video/video-42.mp4",
+      "poster": "/assets/library/posters/video-42.webp",
+      "source": "07-Other-Professional-Work/Vibe to h ÃƒÂ°Ã…Â¸Ã¢â‚¬ÂÃ‚Â¥.mp4",
+      "title": "Selected film / 42",
+      "categories": [
+        "creative-reels"
+      ],
+      "duration": 26.27,
+      "width": 608,
+      "height": 1080,
+      "aspectRatio": 0.56296
+    },
+    {
+      "src": "/assets/library/video/video-43.mp4",
+      "poster": "/assets/library/posters/video-43.webp",
+      "source": "07-Other-Professional-Work/Wait for endÃƒÂ°Ã…Â¸Ã‹Å“Ã¢â‚¬Å¡ÃƒÂ°Ã…Â¸Ã‹Å“Ã¢â‚¬Å¡last m toh sir ko he l liyaÃƒÂ°Ã…Â¸Ã‹Å“Ã‚ÂÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â#viralreeÃƒâ€žÃ‚Âºs #trendingsongsÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â #exploremore #bareilly .mp4",
+      "title": "Selected film / 43",
+      "categories": [
+        "creative-reels"
+      ],
+      "duration": 16.2,
+      "width": 608,
+      "height": 1080,
+      "aspectRatio": 0.56296
+    },
+    {
+      "src": "/assets/library/video/video-44.mp4",
+      "poster": "/assets/library/posters/video-44.webp",
+      "source": "07-Other-Professional-Work/When youre ignoring him and he pulled out this move ÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â_ÃƒÂ°Ã…Â¸Ã‚Â©Ã‚Â¹#acting #reel #viralvideos #college #ya.mp4",
+      "title": "Selected film / 44",
+      "categories": [
+        "creative-reels"
+      ],
+      "duration": 35.97,
+      "width": 608,
+      "height": 1080,
+      "aspectRatio": 0.56296
+    },
+    {
+      "src": "/assets/library/video/video-45.mp4",
+      "poster": "/assets/library/posters/video-45.webp",
+      "source": "07-Other-Professional-Work/Yeah song mera liya he bna hÃƒÂ°Ã…Â¸Ã¢â€žÂ¢Ã¢â‚¬Å¾ÃƒÂ¢Ã¢â€žÂ¢Ã‚Â¥ÃƒÂ¯Ã‚Â¸Ã‚Â#viral #trending #popular #invertisuniversity #explore #explorepa.mp4",
+      "title": "Selected film / 45",
+      "categories": [
+        "creative-reels"
+      ],
+      "duration": 15.07,
+      "width": 608,
+      "height": 1080,
+      "aspectRatio": 0.56296
+    },
+    {
+      "src": "/assets/library/video/video-46.mp4",
+      "poster": "/assets/library/posters/video-46.webp",
+      "source": "07-Other-Professional-Work/ÃƒÂ°Ã…Â¸Ã‹Å“Ã¢â€šÂ¬.mp4",
+      "title": "Selected film / 46",
+      "categories": [
+        "creative-reels"
+      ],
+      "duration": 19.15,
+      "width": 608,
+      "height": 1080,
+      "aspectRatio": 0.56296
+    },
+    {
+      "src": "/assets/library/video/video-47.mp4",
+      "poster": "/assets/library/posters/tuuuu-landscape.webp",
+      "source": "07-Other-Professional-Work/Tuuuuuuu#talwinder.mp4",
+      "title": "Cinematic Reels — Featured Banner Film",
+      "categories": [
+        "cinematic-reels"
+      ],
+      "duration": 17.33,
+      "width": 1280,
+      "height": 720,
+      "aspectRatio": 1.77778
+    }
+  ],
+  "excludedVideos": [
+    {
+      "source": "05-Modeling/Walking-Reels/Walk ÃƒÂ°Ã…Â¸Ã¢â‚¬ÂÃ‚Â¥ÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â_ÃƒÂ°Ã…Â¸Ã¢â‚¬ÂÃ‚Â¥#viral #trending #reels #instagram #popular #trendingreels #attiudeking.mp4",
+      "reason": "Low-resolution 360 × 640 copy; excluded from the public gallery for image quality."
+    },
+    {
+      "source": "07-Other-Professional-Work/AQM-98_zfzyXP7jQyIaZoJUhlCeZrBPpjPwlt6j8UeRHthSAJ_Qb9eYK7G0hv4dsWxRfUpslF0-HIURBkKGKSTSIVgFdEXql.mp4",
+      "reason": "Exact duplicate of a higher-quality walking reel already assigned to the movement gallery."
+    },
+    {
+      "source": "07-Other-Professional-Work/ÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚Â_ÃƒÂ°Ã…Â¸Ã¢â‚¬ÂÃ‚Â¥#viral #viralvideos #trending #explorepageÃƒÂ¢Ã…â€œÃ‚Â¨ #explore #bareilly #trendingreels.mp4",
+      "reason": "Low-resolution 360 × 640 copy; excluded from the public gallery for image quality."
+    },
+    {
+      "source": "07-Other-Professional-Work/ÃƒÂ¢Ã‚ÂÃ‚Â¤ÃƒÂ¯Ã‚Â¸Ã‚ÂÃƒÂ°Ã…Â¸Ã‹Å“Ã‚Â#viral #trending #reels #instagram #invertisuniversity #funcitywaterpark #bareilly #model #lo.mp4",
+      "reason": "Personal venue footage outside the curated model and creative portfolio scope."
+    }
+  ]
+}
