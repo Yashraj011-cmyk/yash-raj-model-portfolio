@@ -335,6 +335,9 @@ button { font: inherit; }
 .text-link svg { transition: transform 0.2s ease; }
 .text-link:hover svg { transform: translateX(4px); }
 [data-reveal] { opacity: 0; transform: translateY(24px); }
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal] { opacity: 1; transform: none; }
+}
 
 /* 01 Introduction */
 .intro-section { padding-top: 120px; padding-bottom: 138px; background: var(--ink); }
@@ -705,6 +708,11 @@ button { font: inherit; }
 .behind-project-links > a span:last-child { display: flex; align-items: center; gap: 8px; }
 .behind-project-links svg { transition: transform 0.2s ease; }
 .behind-project-links > a:hover svg { transform: translateX(4px); }
+.behind-project-card { flex-direction: column; align-items: stretch !important; gap: 14px !important; }
+.behind-project-image { position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; background: #171410; }
+.behind-project-image img { object-fit: cover; }
+.behind-project-meta { display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+.behind-project-meta span:last-child { display: flex; align-items: center; gap: 8px; }
 .archive-links {
   display: grid;
   grid-template-columns: 1fr 1fr;
