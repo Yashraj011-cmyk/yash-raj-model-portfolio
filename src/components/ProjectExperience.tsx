@@ -339,19 +339,17 @@ function Digitals({ images }: { images: GalleryImage[] }) {
 
 function AlbumBook() {
   const pages = [
-    { title: "WISH LIST", src: assetPath("/assets/library/images/photo-04.webp"), alt: "Yash Raj album photograph" },
-    { title: "January", src: assetPath("/assets/library/images/photo-11.webp"), alt: "Yash Raj album photograph" },
-    { title: "February", src: assetPath("/assets/library/images/photo-24.webp"), alt: "Yash Raj album photograph" },
-    { title: "March", src: assetPath("/assets/library/images/photo-28.webp"), alt: "Yash Raj album photograph" },
-    { title: "April", src: assetPath("/assets/library/images/photo-34.webp"), alt: "Yash Raj album photograph" },
-    { title: "May", src: assetPath("/assets/library/images/photo-40.webp"), alt: "Yash Raj album photograph" },
-    { title: "June", src: assetPath("/assets/library/images/photo-44.webp"), alt: "Yash Raj album photograph" },
-    { title: "July", src: assetPath("/assets/library/images/photo-45.webp"), alt: "Yash Raj album photograph" },
+    { title: "WISH LIST", srcs: [assetPath("/assets/library/images/photo-05.webp"), assetPath("/assets/library/images/photo-06.webp"), assetPath("/assets/library/images/photo-07.webp")] },
+    { title: "January", srcs: [assetPath("/assets/library/images/photo-08.webp"), assetPath("/assets/library/images/photo-25.webp"), assetPath("/assets/library/images/photo-26.webp")] },
+    { title: "February", srcs: [assetPath("/assets/library/images/photo-30.webp"), assetPath("/assets/library/images/photo-31.webp"), assetPath("/assets/library/images/photo-32.webp")] },
+    { title: "March", srcs: [assetPath("/assets/library/images/photo-33.webp"), assetPath("/assets/library/images/photo-35.webp"), assetPath("/assets/library/images/photo-36.webp")] },
+    { title: "April", srcs: [assetPath("/assets/library/images/photo-38.webp"), assetPath("/assets/library/images/photo-39.webp"), assetPath("/assets/library/images/photo-41.webp")] },
+    { title: "May", srcs: [assetPath("/assets/library/images/photo-42.webp"), assetPath("/assets/library/images/photo-43.webp"), assetPath("/assets/library/images/photo-45.webp")] },
   ];
   const [idx, setIdx] = useState(0);
   const [flip, setFlip] = useState<{ dir: number; next: number } | null>(null);
   const [full, setFull] = useState<number | null>(null);
-  useEffect(() => { pages.forEach((pg) => { const im = new window.Image(); im.src = pg.src; }); // eslint-disable-next-line react-hooks/exhaustive-deps
+  useEffect(() => { pages.forEach((pg) => pg.srcs.forEach((src) => { const im = new window.Image(); im.src = src; })); // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
   const drag = useRef<{ x: number; moved: number } | null>(null);
   const turn = (dir: number) => {
@@ -361,27 +359,19 @@ function AlbumBook() {
     setFlip({ dir, next });
     setTimeout(() => { setIdx(next); setFlip(null); }, 1750);
   };
-  useEffect(() => {
-    if (full !== null) return;
-    const timer = setInterval(() => {
-      setIdx((v) => {
-        const next = v + 1 >= pages.length ? 0 : v + 1;
-        setFlip({ dir: 1, next });
-        setTimeout(() => setFlip(null), 1750);
-        return next;
-      });
-    }, 5200);
-    return () => clearInterval(timer);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [full]);
   const page = (i: number) => {
     if (i < 0 || i >= pages.length) return <div className="album-page album-page--blank" />;
     return (
       <div className="album-page">
         <span className="album-page-title">{pages[i].title}</span>
         <span className="album-page-sub">YASH RAJ · 2026</span>
-        <span className="album-page-photo">
-          <Image src={pages[i].src} alt={pages[i].alt} fill sizes="(max-width: 760px) 42vw, 22vw" />
+        <span className="album-sticker" aria-hidden="true">☺</span>
+        <span className="album-page-photo album-page-photo--main">
+          <Image src={pages[i].srcs[0]} alt="Yash Raj album photograph" fill sizes="(max-width: 760px) 80vw, 30vw" />
+        </span>
+        <span className="album-page-row">
+          <span className="album-page-photo"><Image src={pages[i].srcs[1]} alt="Yash Raj album photograph" fill sizes="(max-width: 760px) 40vw, 15vw" /></span>
+          <span className="album-page-photo"><Image src={pages[i].srcs[2]} alt="Yash Raj album photograph" fill sizes="(max-width: 760px) 40vw, 15vw" /></span>
         </span>
         <span className="album-page-note">beyond the frame…</span>
         <span className="album-page-num">{i + 1}</span>
@@ -433,7 +423,7 @@ function AlbumBook() {
         <div className="full-view" role="dialog" aria-label="Full view photo" onClick={() => setFull(null)}>
           <button type="button" className="full-view-close" aria-label="Close full view">✕</button>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={pages[full].src} alt={pages[full].alt} />
+          <img src={pages[full].srcs[0]} alt="Yash Raj album photograph" />
         </div>
       )}
     </section>
