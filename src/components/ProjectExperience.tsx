@@ -365,7 +365,6 @@ function AlbumBook() {
       <div className="album-page">
         <span className="album-page-title">{pages[i].title}</span>
         <span className="album-page-sub">YASH RAJ · 2026</span>
-        <span className="album-sticker" aria-hidden="true">☺</span>
         <span className="album-page-photo album-page-photo--main">
           <Image src={pages[i].srcs[0]} alt="Yash Raj album photograph" fill sizes="(max-width: 760px) 80vw, 30vw" />
         </span>
@@ -385,6 +384,7 @@ function AlbumBook() {
       <div className="album-head">
         <span className="album-year">2026 📎</span>
         <span className="album-count">✒ {pages.length} Pages</span>
+        <span className="album-hint">← Swipe or tap the arrows to flip the pages →</span>
       </div>
       <div
         className="album-book"
