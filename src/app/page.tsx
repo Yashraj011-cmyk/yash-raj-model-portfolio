@@ -418,9 +418,9 @@ function FeaturedFilms() {
 
 function Movement() {
   const frames = [
-    { src: poster("video-31.webp"), alt: "Yash Raj framed by bougainvillea blossoms during a movement shoot", title: "Still presence", route: "movement" },
-    { src: poster("video-29.webp"), alt: "Yash Raj outdoors in a white shirt during a walking reel", title: "In motion", route: "movement" },
-    { src: poster("video-32.webp"), alt: "Yash Raj walking across campus in casual wear", title: "A walk through", route: "movement" },
+    { src: poster("video-31.webp"), alt: "Yash Raj framed by bougainvillea blossoms during a movement shoot", title: "Still presence", route: "still-presence" },
+    { src: poster("video-29.webp"), alt: "Yash Raj outdoors in a white shirt during a walking reel", title: "In motion", route: "in-motion" },
+    { src: poster("video-32.webp"), alt: "Yash Raj walking across campus in casual wear", title: "A walk through", route: "a-walk-through" },
   ];
   return (
     <section className="movement-section section-pad" id="movement">
