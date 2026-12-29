@@ -449,6 +449,56 @@ function Movement() {
   );
 }
 
+
+function CurvedStrip() {
+  const frames = [
+    { src: image("editorial-portrait.webp"), alt: "Editorial portrait of Yash Raj" },
+    { src: image("blue-kurta-portrait.webp"), alt: "Yash Raj in a blue kurta" },
+    { src: image("modelling-red-full.webp"), alt: "Yash Raj modelling against a red background" },
+    { src: image("editorial-outdoor.webp"), alt: "Outdoor portrait of Yash Raj" },
+    { src: image("editorial-full-length.webp"), alt: "Full-length editorial photograph of Yash Raj" },
+    { src: image("hero-blue-kurta.webp"), alt: "Yash Raj portrait in blue" },
+  ];
+  const [active, setActive] = useState(0);
+  const move = (dir: number) => setActive((v) => (v + dir + frames.length) % frames.length);
+  return (
+    <section className="curved-strip-section" aria-label="Curved photo gallery">
+      <div className="curved-strip-stage">
+        <span className="curved-strip-title" aria-hidden="true">BEYOND THE FRAME</span>
+        {frames.map((frame, i) => {
+          let d = i - active;
+          if (d > frames.length / 2) d -= frames.length;
+          if (d < -frames.length / 2) d += frames.length;
+          const ad = Math.abs(d);
+          return (
+            <button
+              type="button"
+              key={frame.src}
+              className="curved-strip-card"
+              aria-label={frame.alt}
+              onClick={() => setActive(i)}
+              style={{
+                transform: `translateX(${d * 58}%) translateZ(${-Math.pow(ad, 1.5) * 90}px) rotateY(${d * -14}deg) scale(${1 - ad * 0.07})`,
+                zIndex: 20 - ad,
+                filter: `brightness(${1 - ad * 0.18})`,
+                opacity: ad > 2 ? 0 : 1,
+                pointerEvents: ad > 2 ? "none" : "auto",
+              }}
+            >
+              <Image src={frame.src} alt={frame.alt} fill sizes="(max-width: 760px) 52vw, 24vw" />
+            </button>
+          );
+        })}
+      </div>
+      <div className="curved-strip-controls">
+        <button type="button" onClick={() => move(-1)} aria-label="Previous photo">← Prev</button>
+        <span>{String(active + 1).padStart(2, "0")} / {String(frames.length).padStart(2, "0")}</span>
+        <button type="button" onClick={() => move(1)} aria-label="Next photo">Next →</button>
+      </div>
+    </section>
+  );
+}
+
 function Editorial() {
   const frames = [
     { src: image("editorial-monochrome.webp"), alt: "Black-and-white portrait of Yash Raj", className: "editorial-stack--back" },
@@ -646,6 +696,7 @@ export default function Home() {
       <SelectedWorks />
       <FeaturedFilms />
       <Movement />
+      <CurvedStrip />
       <Editorial />
       <BehindFrame />
       <About />

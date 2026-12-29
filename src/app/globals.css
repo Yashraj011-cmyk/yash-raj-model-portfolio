@@ -1656,3 +1656,13 @@ button { font: inherit; }
   .hero-image { animation: none; }
   .editorial-cursor { display: none !important; }
 }
+
+/* Curved photo strip (Effect 3) */
+.curved-strip-section{background:#050505;padding:4rem 0 3rem;overflow:hidden}
+.curved-strip-stage{position:relative;height:min(72vh,640px);min-height:420px;perspective:1200px}
+.curved-strip-title{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(180deg);writing-mode:vertical-rl;font-family:Georgia,serif;font-size:clamp(2.6rem,7vh,4.6rem);letter-spacing:.12em;white-space:nowrap;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.5);z-index:1;pointer-events:none}
+.curved-strip-card{position:absolute;left:50%;top:50%;width:min(300px,52vw);aspect-ratio:2/3;margin:0;translate:-50% -50%;border:0;padding:0;border-radius:18px;overflow:hidden;cursor:pointer;background:#111;box-shadow:0 30px 70px rgba(0,0,0,.65);transition:transform .8s cubic-bezier(.22,1,.36,1),filter .8s,opacity .8s}
+.curved-strip-card img{object-fit:cover}
+.curved-strip-controls{display:flex;align-items:center;justify-content:center;gap:1.2rem;color:#bbb;font-size:.85rem;letter-spacing:.15em}
+.curved-strip-controls button{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:.55rem 1.2rem;cursor:pointer}
+.curved-strip-controls button:hover{background:#fff;color:#000}
