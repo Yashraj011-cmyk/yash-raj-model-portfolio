@@ -394,7 +394,7 @@ function FeaturedFilms() {
       <div className="music-heading" data-reveal>
         <span className="eyebrow">IN MOTION</span>
         <h2>Stories<br /><em>unfold.</em></h2>
-        <p>Har film ek kahani hai — poster par click karo, film aur uske peeche ki duniya khul jayegi.</p>
+        <p>Each film opens into its own archive of moving images and behind-the-scenes moments.</p>
       </div>
       <div className="music-grid">
         {films.map((film, index) => (
