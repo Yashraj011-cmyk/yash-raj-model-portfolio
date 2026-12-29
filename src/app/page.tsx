@@ -533,7 +533,7 @@ function OrbitGallery() {
 }
 
 function VideoRibbon() {
-  const clips = [48, 29, 31, 32, 20, 22].map((num) => ({
+  const clips = [49, 48, 29, 31, 32, 20, 22].map((num) => ({
     src: `${basePath}/assets/library/video/video-${num}.mp4`,
     poster: poster(`video-${num}.webp`),
     label: `Yash Raj reel ${num}`,
