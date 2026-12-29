@@ -1753,3 +1753,11 @@ button { font: inherit; }
 .gallery-hub-tabs button.active{background:#fff;color:#000;border-color:#fff}
 .gallery-hub-panel{animation:hub-in .6s cubic-bezier(.22,1,.36,1)}
 @keyframes hub-in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+
+
+/* Album collage pages */
+.album-page-photo--main{flex:1.6}
+.album-page-row{display:flex;gap:.5rem;flex:1;margin-top:.5rem}
+.album-page-row .album-page-photo{flex:1}
+.album-page-photo img{object-fit:cover}
+.album-sticker{position:absolute;right:.9rem;top:3.4rem;width:42px;height:42px;border-radius:50%;background:#ffd23f;color:#222;display:flex;align-items:center;justify-content:center;font-size:1.25rem;transform:rotate(12deg);z-index:2;box-shadow:0 8px 18px rgba(0,0,0,.2)}
