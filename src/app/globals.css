@@ -1766,3 +1766,11 @@ button { font: inherit; }
 .album-hint{color:#fff;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:.45rem 1.1rem;font-size:.82rem;letter-spacing:.06em;margin:.7rem auto 0;display:inline-block;animation:album-hint-nudge 1.8s ease-in-out infinite}
 @keyframes album-hint-nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(6px)}}
 @media (prefers-reduced-motion:reduce){.album-hint{animation:none}}
+
+
+.album-cover{background:linear-gradient(150deg,#171717,#2b2118 70%,#171717);color:#f3ead9;align-items:flex-start;justify-content:center;gap:.7rem}
+.album-cover-kicker{letter-spacing:.34em;font-size:.68rem;color:#d4af37}
+.album-cover-name{font-family:Georgia,serif;font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.02;letter-spacing:.08em}
+.album-cover-line{width:56px;height:2px;background:#d4af37}
+.album-cover-sub{font-family:Georgia,serif;font-style:italic;font-size:1.15rem;color:#e8dcc2}
+.album-cover-foot{letter-spacing:.28em;font-size:.62rem;color:#b8a888;margin-top:1.2rem}
