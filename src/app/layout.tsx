@@ -15,11 +15,20 @@ export const metadata: Metadata = {
     type: "website",
     siteName: "Yash Raj — The Model",
     locale: "en_IN",
+    images: [
+      {
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Yash Raj — Beyond the Frame",
+      },
+    ],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "Yash Raj — The Model | Beyond the Frame",
     description: "Selected images, music films and creative work by Yash Raj.",
+    images: ["/og-image.jpg"],
   },
 };
 
