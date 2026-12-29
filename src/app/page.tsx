@@ -460,10 +460,28 @@ function CurvedStrip() {
     { src: image("hero-blue-kurta.webp"), alt: "Yash Raj portrait in blue" },
   ];
   const [active, setActive] = useState(0);
+  const [dragX, setDragX] = useState<number | null>(null);
   const move = (dir: number) => setActive((v) => (v + dir + frames.length) % frames.length);
+  useEffect(() => {
+    if (dragX !== null) return;
+    const timer = setInterval(() => move(1), 3000);
+    return () => clearInterval(timer);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [dragX, active]);
   return (
     <section className="curved-strip-section" aria-label="Curved photo gallery">
-      <div className="curved-strip-stage">
+      <div
+        className="curved-strip-stage"
+        onPointerDown={(e) => setDragX(e.clientX)}
+        onPointerUp={(e) => {
+          if (dragX === null) return;
+          const dx = e.clientX - dragX;
+          if (dx < -40) move(1);
+          else if (dx > 40) move(-1);
+          setDragX(null);
+        }}
+        onPointerLeave={() => setDragX(null)}
+      >
         <span className="curved-strip-title" aria-hidden="true">BEYOND THE FRAME</span>
         {frames.map((frame, i) => {
           let d = i - active;

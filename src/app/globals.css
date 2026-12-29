@@ -1666,3 +1666,5 @@ button { font: inherit; }
 .curved-strip-controls{display:flex;align-items:center;justify-content:center;gap:1.2rem;color:#bbb;font-size:.85rem;letter-spacing:.15em}
 .curved-strip-controls button{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:.55rem 1.2rem;cursor:pointer}
 .curved-strip-controls button:hover{background:#fff;color:#000}
+.curved-strip-stage{touch-action:pan-y;cursor:grab}
+.curved-strip-stage:active{cursor:grabbing}
