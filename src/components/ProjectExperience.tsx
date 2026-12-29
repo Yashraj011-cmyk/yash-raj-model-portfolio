@@ -339,16 +339,20 @@ function Digitals({ images }: { images: GalleryImage[] }) {
 
 function AlbumBook() {
   const pages = [
-    { title: "WISH LIST", src: assetPath("/assets/images/editorial-portrait.webp"), alt: "Editorial portrait of Yash Raj" },
-    { title: "January", src: assetPath("/assets/images/modelling-red-full.webp"), alt: "Yash Raj modelling against a red background" },
-    { title: "February", src: assetPath("/assets/images/editorial-outdoor.webp"), alt: "Outdoor portrait of Yash Raj" },
-    { title: "March", src: assetPath("/assets/images/editorial-full-length.webp"), alt: "Full-length editorial photograph of Yash Raj" },
-    { title: "April", src: assetPath("/assets/library/images/model-headshot.webp"), alt: "Model headshot of Yash Raj" },
-    { title: "May", src: assetPath("/assets/library/images/photo-23.webp"), alt: "Yash Raj modelling photograph" },
+    { title: "WISH LIST", src: assetPath("/assets/library/images/photo-04.webp"), alt: "Yash Raj album photograph" },
+    { title: "January", src: assetPath("/assets/library/images/photo-11.webp"), alt: "Yash Raj album photograph" },
+    { title: "February", src: assetPath("/assets/library/images/photo-24.webp"), alt: "Yash Raj album photograph" },
+    { title: "March", src: assetPath("/assets/library/images/photo-28.webp"), alt: "Yash Raj album photograph" },
+    { title: "April", src: assetPath("/assets/library/images/photo-34.webp"), alt: "Yash Raj album photograph" },
+    { title: "May", src: assetPath("/assets/library/images/photo-40.webp"), alt: "Yash Raj album photograph" },
+    { title: "June", src: assetPath("/assets/library/images/photo-44.webp"), alt: "Yash Raj album photograph" },
+    { title: "July", src: assetPath("/assets/library/images/photo-45.webp"), alt: "Yash Raj album photograph" },
   ];
   const [idx, setIdx] = useState(0);
   const [flip, setFlip] = useState<{ dir: number; next: number } | null>(null);
   const [full, setFull] = useState<number | null>(null);
+  useEffect(() => { pages.forEach((pg) => { const im = new window.Image(); im.src = pg.src; }); // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
   const drag = useRef<{ x: number; moved: number } | null>(null);
   const turn = (dir: number) => {
     if (flip) return;
