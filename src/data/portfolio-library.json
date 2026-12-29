@@ -1377,6 +1377,19 @@
       "images": [],
       "videos": [
         {
+          "src": "/assets/library/video/video-49.mp4",
+          "poster": "/assets/library/posters/video-49.webp",
+          "source": "youtube-shorts/GgffjIBPP44",
+          "title": "Creative reel / 49",
+          "categories": [
+            "creative-reels"
+          ],
+          "duration": 14.7,
+          "width": 608,
+          "height": 1080,
+          "aspectRatio": 0.5625
+        },
+        {
           "src": "/assets/library/video/video-48.mp4",
           "poster": "/assets/library/posters/video-48.webp",
           "source": "New reel shared by Nandni (sofa emotional reel)",
@@ -2650,6 +2663,19 @@
       "width": 608,
       "height": 1080,
       "aspectRatio": 0.562962962962963
+    },
+    {
+      "src": "/assets/library/video/video-49.mp4",
+      "poster": "/assets/library/posters/video-49.webp",
+      "source": "youtube-shorts/GgffjIBPP44",
+      "title": "Creative reel / 49",
+      "categories": [
+        "creative-reels"
+      ],
+      "duration": 14.7,
+      "width": 608,
+      "height": 1080,
+      "aspectRatio": 0.5625
     }
   ],
   "excludedVideos": [
