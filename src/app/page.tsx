@@ -656,7 +656,7 @@ function AlbumBook() {
     const next = idx + dir;
     if (next < 0 || next >= pages.length) return;
     setFlip({ dir, next });
-    setTimeout(() => { setIdx(next); setFlip(null); }, 1150);
+    setTimeout(() => { setIdx(next); setFlip(null); }, 1750);
   };
   useEffect(() => {
     if (full !== null) return;
@@ -664,10 +664,10 @@ function AlbumBook() {
       setIdx((v) => {
         const next = v + 1 >= pages.length ? 0 : v + 1;
         setFlip({ dir: 1, next });
-        setTimeout(() => setFlip(null), 1150);
+        setTimeout(() => setFlip(null), 1750);
         return next;
       });
-    }, 4500);
+    }, 5200);
     return () => clearInterval(timer);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [full]);
@@ -733,6 +733,38 @@ function AlbumBook() {
           <img src={pages[full].src} alt={pages[full].alt} />
         </div>
       )}
+    </section>
+  );
+}
+
+
+function GalleryHub() {
+  const tabs = [
+    { id: "orbit", label: "Orbit" },
+    { id: "reels", label: "Reels" },
+    { id: "album", label: "Album" },
+    { id: "editorial", label: "Editorial" },
+  ] as const;
+  const [tab, setTab] = useState<(typeof tabs)[number]["id"]>("orbit");
+  return (
+    <section className="gallery-hub" id="gallery">
+      <div className="section-kicker" data-reveal>
+        <span>05 / GALLERY</span>
+        <span>ONE PLACE · FOUR VIEWS</span>
+      </div>
+      <div className="gallery-hub-tabs" role="tablist" aria-label="Gallery views">
+        {tabs.map((t) => (
+          <button key={t.id} type="button" role="tab" aria-selected={tab === t.id} className={tab === t.id ? "active" : ""} onClick={() => setTab(t.id)}>
+            {t.label}
+          </button>
+        ))}
+      </div>
+      <div key={tab} className="gallery-hub-panel">
+        {tab === "orbit" && <OrbitGallery />}
+        {tab === "reels" && <VideoRibbon />}
+        {tab === "album" && <AlbumBook />}
+        {tab === "editorial" && <Editorial />}
+      </div>
     </section>
   );
 }
@@ -901,11 +933,8 @@ export default function Home() {
       <Intro />
       <SelectedWorks />
       <FeaturedFilms />
-      <VideoRibbon />
       <Movement />
-      <OrbitGallery />
-      <Editorial />
-      <AlbumBook />
+      <GalleryHub />
       <BehindFrame />
       <About />
       <Contact />
