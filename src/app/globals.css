@@ -1727,14 +1727,14 @@ button { font: inherit; }
 .album-page-title{color:#1c1c1c;font-weight:700;letter-spacing:.12em;font-size:clamp(.95rem,2.4vw,1.3rem)}
 .album-page-sub{color:#8a7a5c;font-size:.62rem;letter-spacing:.22em;margin:.25rem 0 .7rem}
 .album-page-photo{position:relative;flex:1;border-radius:6px;overflow:hidden}
-.album-page-photo img{object-fit:cover}
+.album-page-photo img{object-fit:contain;background:#efe4cd}
 .album-page-note{color:#6b5b3e;font-family:Georgia,serif;font-style:italic;margin-top:.7rem}
 .album-page-num{position:absolute;right:1rem;bottom:.7rem;color:#8a7a5c;font-size:.8rem}
-.album-flip{position:absolute;left:50%;top:50%;width:min(322px,44vw);height:min(472px,54vh);transform-origin:left center;transform-style:preserve-3d;z-index:5}
+.album-flip{position:absolute;left:50%;top:50%;width:min(322px,44vw);height:min(472px,54vh);transform-origin:left center;transform-style:preserve-3d;z-index:5;will-change:transform}
 .album-flip--next{transform:translate(8px,-50%) rotateY(0deg);animation:album-next 1.7s cubic-bezier(.45,.05,.25,1) forwards}
 .album-flip--prev{transform:translate(8px,-50%) rotateY(-180deg);animation:album-prev 1.7s cubic-bezier(.45,.05,.25,1) forwards}
-@keyframes album-next{0%{transform:translate(8px,-50%) rotateY(0deg) skewY(0deg)}35%{transform:translate(8px,-50%) rotateY(-62deg) skewY(-1.6deg)}65%{transform:translate(8px,-50%) rotateY(-118deg) skewY(1.6deg)}100%{transform:translate(8px,-50%) rotateY(-180deg) skewY(0deg)}}
-@keyframes album-prev{0%{transform:translate(8px,-50%) rotateY(-180deg) skewY(0deg)}35%{transform:translate(8px,-50%) rotateY(-118deg) skewY(1.6deg)}65%{transform:translate(8px,-50%) rotateY(-62deg) skewY(-1.6deg)}100%{transform:translate(8px,-50%) rotateY(0deg) skewY(0deg)}}
+@keyframes album-next{0%{transform:translate(8px,-50%) rotateY(0deg)}100%{transform:translate(8px,-50%) rotateY(-180deg)}}
+@keyframes album-prev{0%{transform:translate(8px,-50%) rotateY(-180deg)}100%{transform:translate(8px,-50%) rotateY(0deg)}}
 .album-flip-front,.album-flip-back{position:absolute;inset:0;backface-visibility:hidden;border-radius:8px;overflow:hidden}
 .album-flip-front{box-shadow:-24px 0 36px rgba(0,0,0,.28) inset}
 .album-flip-back{transform:rotateY(180deg);box-shadow:24px 0 36px rgba(0,0,0,.28) inset}
