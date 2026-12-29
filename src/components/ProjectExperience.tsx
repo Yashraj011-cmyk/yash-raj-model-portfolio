@@ -337,6 +337,105 @@ function Digitals({ images }: { images: GalleryImage[] }) {
   );
 }
 
+function AlbumBook() {
+  const pages = [
+    { title: "WISH LIST", src: assetPath("/assets/images/editorial-portrait.webp"), alt: "Editorial portrait of Yash Raj" },
+    { title: "January", src: assetPath("/assets/images/modelling-red-full.webp"), alt: "Yash Raj modelling against a red background" },
+    { title: "February", src: assetPath("/assets/images/editorial-outdoor.webp"), alt: "Outdoor portrait of Yash Raj" },
+    { title: "March", src: assetPath("/assets/images/editorial-full-length.webp"), alt: "Full-length editorial photograph of Yash Raj" },
+    { title: "April", src: assetPath("/assets/library/images/model-headshot.webp"), alt: "Model headshot of Yash Raj" },
+    { title: "May", src: assetPath("/assets/library/images/photo-23.webp"), alt: "Yash Raj modelling photograph" },
+  ];
+  const [idx, setIdx] = useState(0);
+  const [flip, setFlip] = useState<{ dir: number; next: number } | null>(null);
+  const [full, setFull] = useState<number | null>(null);
+  const drag = useRef<{ x: number; moved: number } | null>(null);
+  const turn = (dir: number) => {
+    if (flip) return;
+    const next = idx + dir;
+    if (next < 0 || next >= pages.length) return;
+    setFlip({ dir, next });
+    setTimeout(() => { setIdx(next); setFlip(null); }, 1750);
+  };
+  useEffect(() => {
+    if (full !== null) return;
+    const timer = setInterval(() => {
+      setIdx((v) => {
+        const next = v + 1 >= pages.length ? 0 : v + 1;
+        setFlip({ dir: 1, next });
+        setTimeout(() => setFlip(null), 1750);
+        return next;
+      });
+    }, 5200);
+    return () => clearInterval(timer);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [full]);
+  const page = (i: number) => {
+    if (i < 0 || i >= pages.length) return <div className="album-page album-page--blank" />;
+    return (
+      <div className="album-page">
+        <span className="album-page-title">{pages[i].title}</span>
+        <span className="album-page-sub">YASH RAJ · 2026</span>
+        <span className="album-page-photo">
+          <Image src={pages[i].src} alt={pages[i].alt} fill sizes="(max-width: 760px) 42vw, 22vw" />
+        </span>
+        <span className="album-page-note">beyond the frame…</span>
+        <span className="album-page-num">{i + 1}</span>
+      </div>
+    );
+  };
+  const leftIdx = flip && flip.dir < 0 ? flip.next - 1 : idx - 1;
+  const rightIdx = flip && flip.dir > 0 ? flip.next + 1 : idx;
+  return (
+    <section className="album-section" aria-label="Album book gallery">
+      <div className="album-head">
+        <span className="album-year">2026 📎</span>
+        <span className="album-count">✒ {pages.length} Pages</span>
+      </div>
+      <div
+        className="album-book"
+        onPointerDown={(e) => { drag.current = { x: e.clientX, moved: 0 }; }}
+        onPointerMove={(e) => { if (drag.current) drag.current.moved = Math.max(drag.current.moved, Math.abs(e.clientX - drag.current.x)); }}
+        onPointerUp={(e) => {
+          if (!drag.current) return;
+          const dx = e.clientX - drag.current.x;
+          if (dx < -40) turn(1);
+          else if (dx > 40) turn(-1);
+          else if (drag.current.moved < 8) setFull(idx);
+          drag.current = null;
+        }}
+      >
+        <div className="album-spread" />
+        <div className="album-left">{page(leftIdx)}</div>
+        <div className="album-right">{page(rightIdx)}</div>
+        {flip && (
+          <div className={`album-flip ${flip.dir > 0 ? "album-flip--next" : "album-flip--prev"}`}>
+            <div className="album-flip-front">{page(flip.dir > 0 ? idx : flip.next)}</div>
+            <div className="album-flip-back">{page(flip.dir > 0 ? flip.next : idx)}</div>
+          </div>
+        )}
+      </div>
+      <div className="album-controls">
+        <button type="button" onClick={() => turn(-1)} aria-label="Previous page">←</button>
+        <span>Page {idx + 1} / {pages.length}</span>
+        <button type="button" onClick={() => turn(1)} aria-label="Next page">→</button>
+      </div>
+      <div className="album-dots">
+        {pages.map((pg, i) => (
+          <button key={pg.title} type="button" aria-label={`Go to page ${i + 1}`} className={i === idx ? "active" : ""} onClick={() => { if (!flip) setIdx(i); }} />
+        ))}
+      </div>
+      {full !== null && (
+        <div className="full-view" role="dialog" aria-label="Full view photo" onClick={() => setFull(null)}>
+          <button type="button" className="full-view-close" aria-label="Close full view">✕</button>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={pages[full].src} alt={pages[full].alt} />
+        </div>
+      )}
+    </section>
+  );
+}
+
 export default function ProjectExperience({ project }: { project: PortfolioProject }) {
   const reduceMotion = useReducedMotion();
   const isFilm = project.slug === "sawal" || project.slug === "nazdikiyan";
@@ -400,6 +499,8 @@ export default function ProjectExperience({ project }: { project: PortfolioProje
           <ArrowRight size={14} />
         </a>
       </section>
+
+      {project.slug === "editorial" && <AlbumBook />}
 
       <section className="project-gallery section-pad" id="project-gallery">
         <div className="section-kicker">
