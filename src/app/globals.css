@@ -1685,3 +1685,28 @@ button { font: inherit; }
 .full-view{position:fixed;inset:0;z-index:200;background:rgba(0,0,0,.94);display:flex;align-items:center;justify-content:center;padding:4vh 4vw;cursor:zoom-out}
 .full-view img,.full-view video{max-width:100%;max-height:92vh;border-radius:14px;object-fit:contain}
 .full-view-close{position:absolute;top:1.2rem;right:1.2rem;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:transparent;color:#fff;font-size:1.1rem;cursor:pointer;z-index:2}
+
+/* Modern music films section */
+.music-section{background:radial-gradient(60% 50% at 20% 0%,rgba(190,30,45,.22),transparent 60%),radial-gradient(50% 45% at 90% 100%,rgba(212,175,55,.16),transparent 60%),#050505;padding:5rem 6vw;overflow:hidden}
+.music-heading{margin:2rem 0 3rem}
+.music-heading h2{font-size:clamp(3rem,9vw,6.5rem);line-height:.95;margin:.4rem 0}
+.music-heading p{color:#bbb;max-width:34rem}
+.music-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:2.5rem}
+.music-card{position:relative;display:block;text-decoration:none;color:#fff;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);border-radius:28px;padding:1.2rem;backdrop-filter:blur(10px);transition:transform .5s cubic-bezier(.22,1,.36,1),border-color .5s}
+.music-card:hover{transform:translateY(-8px) rotate(-.5deg);border-color:rgba(212,175,55,.65)}
+.music-disc{position:absolute;top:2.2rem;right:-2.6rem;width:170px;height:170px;border-radius:50%;background:repeating-radial-gradient(circle,#111 0 3px,#1d1d1d 3px 5px);border:1px solid rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;animation:disc-spin 9s linear infinite;z-index:0}
+.music-disc span{width:52px;height:52px;border-radius:50%;background:radial-gradient(circle,#d4af37,#8a6d1f)}
+@keyframes disc-spin{to{transform:rotate(360deg)}}
+.music-poster{position:relative;display:block;aspect-ratio:16/10;border-radius:20px;overflow:hidden;z-index:1}
+.music-poster img{object-fit:cover;transition:transform .8s cubic-bezier(.22,1,.36,1)}
+.music-card:hover .music-poster img{transform:scale(1.06)}
+.music-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:74px;height:74px;border-radius:50%;background:rgba(255,255,255,.92);color:#000;display:flex;align-items:center;justify-content:center;font-size:1.5rem;padding-left:5px;box-shadow:0 18px 45px rgba(0,0,0,.55);transition:transform .4s}
+.music-card:hover .music-play{transform:translate(-50%,-50%) scale(1.12)}
+.music-meta{display:flex;flex-direction:column;gap:.35rem;padding:1.2rem .4rem .4rem;position:relative;z-index:1}
+.music-title{font-family:Georgia,serif;font-size:clamp(1.9rem,4vw,2.8rem);letter-spacing:.06em}
+.music-tag{color:#bbb;letter-spacing:.12em;text-transform:uppercase;font-size:.78rem}
+.music-eq{display:flex;align-items:flex-end;gap:4px;height:26px;margin:.5rem 0}
+.music-eq i{width:5px;height:100%;background:linear-gradient(#d4af37,#be1e2d);border-radius:3px;transform-origin:bottom;animation:eq-bounce 1s ease-in-out infinite alternate}
+@keyframes eq-bounce{from{transform:scaleY(.25)}to{transform:scaleY(1)}}
+.music-open{letter-spacing:.16em;font-size:.8rem;display:inline-flex;gap:.5rem;align-items:center}
+@media (prefers-reduced-motion:reduce){.music-disc,.music-eq i{animation:none}}

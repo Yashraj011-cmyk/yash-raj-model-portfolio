@@ -382,33 +382,34 @@ function SelectedWorks() {
 
 function FeaturedFilms() {
   const films = [
-    { slug: "sawal", title: "SAWAAL", src: image("sawal-poster.webp"), alt: "SAWAAL music-film poster featuring Yash Raj" },
-    { slug: "nazdikiyan", title: "NAZDIKIYAN", src: image("nazdikiyan-poster.webp"), alt: "NAZDIKIYAN music-film poster featuring Yash Raj" },
+    { slug: "sawal", title: "SAWAAL", src: image("sawal-poster.webp"), alt: "SAWAAL music-film poster featuring Yash Raj", tag: "Music film · Emotional" },
+    { slug: "nazdikiyan", title: "NAZDIKIYAN", src: image("nazdikiyan-poster.webp"), alt: "NAZDIKIYAN music-film poster featuring Yash Raj", tag: "Music film · Romance" },
   ];
   return (
-    <section className="featured-films section-pad" id="films">
+    <section className="music-section" id="films">
       <div className="section-kicker" data-reveal>
         <span>03 / FEATURED MUSIC FILMS</span>
         <span>SELECTED FILM ARCHIVE</span>
       </div>
-      <div className="film-heading" data-reveal>
-        <div>
-          <span className="eyebrow">IN MOTION</span>
-          <h2>Stories<br /><em>unfold.</em></h2>
-        </div>
-        <p>Explore each film to enter its related moving-image archive and behind-the-scenes clips.</p>
+      <div className="music-heading" data-reveal>
+        <span className="eyebrow">IN MOTION</span>
+        <h2>Stories<br /><em>unfold.</em></h2>
+        <p>Har film ek kahani hai — poster par click karo, film aur uske peeche ki duniya khul jayegi.</p>
       </div>
-      <div className="featured-film-grid">
+      <div className="music-grid">
         {films.map((film, index) => (
-          <a className={`featured-film featured-film--${index + 1}`} href={workHref(film.slug)} key={film.slug} data-reveal>
-            <span className="featured-film-image">
+          <a className="music-card" href={workHref(film.slug)} key={film.slug} data-reveal aria-label={`Explore ${film.title}`}>
+            <span className="music-disc" aria-hidden="true"><span /></span>
+            <span className="music-poster">
               <Image src={film.src} alt={film.alt} fill sizes="(max-width: 760px) 92vw, 42vw" />
+              <span className="music-play" aria-hidden="true">▶</span>
             </span>
-            <span className="featured-film-meta">
-              <span>0{index + 1} / MUSIC FILM</span>
-              <span>EXPLORE PROJECT <ArrowRight size={14} /></span>
+            <span className="music-meta">
+              <span className="music-title">{film.title}</span>
+              <span className="music-tag">{film.tag}</span>
+              <span className="music-eq" aria-hidden="true">{[0,1,2,3,4,5,6].map((b) => <i key={b} style={{ animationDelay: `${b * 0.13 + index * 0.2}s` }} />)}</span>
+              <span className="music-open">EXPLORE PROJECT <ArrowRight size={14} /></span>
             </span>
-            <span className="featured-film-title">{film.title}</span>
           </a>
         ))}
       </div>
