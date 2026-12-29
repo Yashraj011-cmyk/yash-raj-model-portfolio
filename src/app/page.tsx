@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { ArrowDown, ArrowDownRight, ArrowRight, Menu, X } from "lucide-react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Lenis from "lenis";
 import { gsap } from "gsap";
 
@@ -450,69 +450,156 @@ function Movement() {
 }
 
 
-function CurvedStrip() {
+
+function OrbitGallery() {
   const frames = [
     { src: image("editorial-portrait.webp"), alt: "Editorial portrait of Yash Raj" },
-    { src: image("blue-kurta-portrait.webp"), alt: "Yash Raj in a blue kurta" },
     { src: image("modelling-red-full.webp"), alt: "Yash Raj modelling against a red background" },
     { src: image("editorial-outdoor.webp"), alt: "Outdoor portrait of Yash Raj" },
     { src: image("editorial-full-length.webp"), alt: "Full-length editorial photograph of Yash Raj" },
-    { src: image("hero-blue-kurta.webp"), alt: "Yash Raj portrait in blue" },
+    { src: `${basePath}/assets/library/images/model-headshot.webp`, alt: "Model headshot of Yash Raj" },
+    { src: `${basePath}/assets/library/images/photo-23.webp`, alt: "Yash Raj modelling photograph" },
   ];
-  const [active, setActive] = useState(0);
-  const [dragX, setDragX] = useState<number | null>(null);
-  const move = (dir: number) => setActive((v) => (v + dir + frames.length) % frames.length);
+  const [progress, setProgress] = useState(0);
+  const [full, setFull] = useState<number | null>(null);
+  const state = useRef({ dragging: false, startX: 0, startProgress: 0, velocity: 0, moved: 0, lastX: 0 });
   useEffect(() => {
-    if (dragX !== null) return;
-    const timer = setInterval(() => move(1), 3000);
-    return () => clearInterval(timer);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [dragX, active]);
+    let frame = 0;
+    const tick = () => {
+      if (!state.current.dragging && full === null) {
+        state.current.velocity *= 0.96;
+        setProgress((v) => v + 0.0022 + state.current.velocity);
+      }
+      frame = requestAnimationFrame(tick);
+    };
+    frame = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(frame);
+  }, [full]);
+  const n = frames.length;
+  const active = ((Math.round(progress) % n) + n) % n;
   return (
-    <section className="curved-strip-section" aria-label="Curved photo gallery">
+    <section className="orbit-section" aria-label="Orbit photo gallery">
       <div
-        className="curved-strip-stage"
-        onPointerDown={(e) => setDragX(e.clientX)}
-        onPointerUp={(e) => {
-          if (dragX === null) return;
-          const dx = e.clientX - dragX;
-          if (dx < -40) move(1);
-          else if (dx > 40) move(-1);
-          setDragX(null);
+        className="orbit-stage"
+        onPointerDown={(e) => { state.current = { dragging: true, startX: e.clientX, startProgress: progress, velocity: 0, moved: 0, lastX: e.clientX }; }}
+        onPointerMove={(e) => {
+          if (!state.current.dragging) return;
+          const dx = e.clientX - state.current.startX;
+          state.current.moved = Math.max(state.current.moved, Math.abs(dx));
+          state.current.velocity = (state.current.lastX - e.clientX) / 9000;
+          state.current.lastX = e.clientX;
+          setProgress(state.current.startProgress - dx / 190);
         }}
-        onPointerLeave={() => setDragX(null)}
+        onPointerUp={() => { state.current.dragging = false; }}
+        onPointerLeave={() => { state.current.dragging = false; }}
       >
-        <span className="curved-strip-title" aria-hidden="true">BEYOND THE FRAME</span>
+        <div className="orbit-glow" aria-hidden="true" />
         {frames.map((frame, i) => {
-          let d = i - active;
-          if (d > frames.length / 2) d -= frames.length;
-          if (d < -frames.length / 2) d += frames.length;
-          const ad = Math.abs(d);
+          let d = i - progress;
+          d = ((d % n) + n * 1.5) % n - n / 2;
+          const angle = (d * 360) / n;
+          const rad = (angle * Math.PI) / 180;
+          const depth = Math.cos(rad);
           return (
             <button
               type="button"
               key={frame.src}
-              className="curved-strip-card"
-              aria-label={frame.alt}
-              onClick={() => setActive(i)}
+              className="orbit-card"
+              aria-label={`${frame.alt}. Click for full view`}
+              onClick={() => { if (state.current.moved < 8) setFull(i); }}
               style={{
-                transform: `translateX(${d * 58}%) translateZ(${-Math.pow(ad, 1.5) * 90}px) rotateY(${d * -14}deg) scale(${1 - ad * 0.07})`,
-                zIndex: 20 - ad,
-                filter: `brightness(${1 - ad * 0.18})`,
-                opacity: ad > 2 ? 0 : 1,
-                pointerEvents: ad > 2 ? "none" : "auto",
+                transform: `translate(${Math.sin(rad) * 330}px, ${depth * -34}px) rotateY(${-Math.sin(rad) * 38}deg) scale(${0.72 + depth * 0.3})`,
+                zIndex: Math.round(20 + depth * 10),
+                filter: `brightness(${0.55 + depth * 0.45})`,
+                opacity: depth < -0.55 ? 0 : 1,
               }}
             >
-              <Image src={frame.src} alt={frame.alt} fill sizes="(max-width: 760px) 52vw, 24vw" />
+              <Image src={frame.src} alt={frame.alt} fill sizes="(max-width: 760px) 55vw, 26vw" />
+            </button>
+          );
+        })}
+        <span className="orbit-count">{String(active + 1).padStart(2, "0")} / {String(n).padStart(2, "0")}</span>
+      </div>
+      {full !== null && (
+        <div className="full-view" role="dialog" aria-label="Full view photo" onClick={() => setFull(null)}>
+          <button type="button" className="full-view-close" aria-label="Close full view">✕</button>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={frames[full].src} alt={frames[full].alt} />
+        </div>
+      )}
+    </section>
+  );
+}
+
+function VideoRibbon() {
+  const clips = [48, 29, 31, 32, 20, 22].map((num) => ({
+    src: `${basePath}/assets/library/video/video-${num}.mp4`,
+    poster: poster(`video-${num}.webp`),
+    label: `Yash Raj reel ${num}`,
+  }));
+  const [progress, setProgress] = useState(0);
+  const [full, setFull] = useState<number | null>(null);
+  const state = useRef({ dragging: false, startX: 0, startProgress: 0, velocity: 0, moved: 0, lastX: 0 });
+  useEffect(() => {
+    let frame = 0;
+    const tick = () => {
+      if (!state.current.dragging && full === null) {
+        state.current.velocity *= 0.96;
+        setProgress((v) => v + 0.0016 + state.current.velocity);
+      }
+      frame = requestAnimationFrame(tick);
+    };
+    frame = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(frame);
+  }, [full]);
+  const n = clips.length;
+  return (
+    <section className="video-ribbon-section" aria-label="Reels gallery">
+      <div className="section-kicker"><span>REELS IN MOTION</span><span>SWIPE · CLICK FOR FULL VIEW</span></div>
+      <div
+        className="video-ribbon-stage"
+        onPointerDown={(e) => { state.current = { dragging: true, startX: e.clientX, startProgress: progress, velocity: 0, moved: 0, lastX: e.clientX }; }}
+        onPointerMove={(e) => {
+          if (!state.current.dragging) return;
+          const dx = e.clientX - state.current.startX;
+          state.current.moved = Math.max(state.current.moved, Math.abs(dx));
+          state.current.velocity = (state.current.lastX - e.clientX) / 9000;
+          state.current.lastX = e.clientX;
+          setProgress(state.current.startProgress - dx / 210);
+        }}
+        onPointerUp={() => { state.current.dragging = false; }}
+        onPointerLeave={() => { state.current.dragging = false; }}
+      >
+        {clips.map((clip, i) => {
+          let d = i - progress;
+          d = ((d % n) + n * 1.5) % n - n / 2;
+          const ad = Math.abs(d);
+          return (
+            <button
+              type="button"
+              key={clip.src}
+              className="video-ribbon-card"
+              aria-label={`${clip.label}. Click for full view`}
+              onClick={() => { if (state.current.moved < 8) setFull(i); }}
+              style={{
+                transform: `translateX(${d * 64}%) translateZ(${-Math.pow(ad, 1.5) * 110}px) rotateY(${d * -16}deg) scale(${1 - ad * 0.08})`,
+                zIndex: 20 - Math.round(ad),
+                filter: `brightness(${1 - ad * 0.2})`,
+                opacity: ad > 2.2 ? 0 : 1,
+                pointerEvents: ad > 2.2 ? "none" : "auto",
+              }}
+            >
+              <video src={clip.src} poster={clip.poster} muted loop autoPlay playsInline preload="metadata" />
             </button>
           );
         })}
       </div>
-      <div className="curved-strip-controls">
-        <button type="button" onClick={() => move(-1)} aria-label="Previous photo">← Prev</button>
-        <span>{String(active + 1).padStart(2, "0")} / {String(frames.length).padStart(2, "0")}</span>
-        <button type="button" onClick={() => move(1)} aria-label="Next photo">Next →</button>
-      </div>
+      {full !== null && (
+        <div className="full-view" role="dialog" aria-label="Full view video" onClick={() => setFull(null)}>
+          <button type="button" className="full-view-close" aria-label="Close full view">✕</button>
+          <video src={clips[full].src} poster={clips[full].poster} controls autoPlay playsInline onClick={(e) => e.stopPropagation()} />
+        </div>
+      )}
     </section>
   );
 }
@@ -713,8 +800,9 @@ export default function Home() {
       <Intro />
       <SelectedWorks />
       <FeaturedFilms />
+      <VideoRibbon />
       <Movement />
-      <CurvedStrip />
+      <OrbitGallery />
       <Editorial />
       <BehindFrame />
       <About />
