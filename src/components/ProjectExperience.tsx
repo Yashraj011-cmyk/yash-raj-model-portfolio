@@ -360,7 +360,16 @@ function AlbumBook() {
     setTimeout(() => { setIdx(next); setFlip(null); }, 1750);
   };
   const page = (i: number) => {
-    if (i < 0 || i >= pages.length) return <div className="album-page album-page--blank" />;
+    if (i < 0) return (
+      <div className="album-page album-cover">
+        <span className="album-cover-kicker">EDITION 01</span>
+        <span className="album-cover-name">YASH<br />RAJ</span>
+        <span className="album-cover-line" />
+        <span className="album-cover-sub">Beyond the Frame</span>
+        <span className="album-cover-foot">MODEL · PERFORMER · INDIA</span>
+      </div>
+    );
+    if (i >= pages.length) return <div className="album-page album-page--blank" />;
     return (
       <div className="album-page">
         <span className="album-page-title">{pages[i].title}</span>
